@@ -1,0 +1,46 @@
+# Company profile. Everything here is made up for the demo.
+name: Brightline Systems & Electricals Pvt Ltd (fictional)
+contact_email: bids@example.com
+
+# Capability keywords/phrases matched against tender title, category and description.
+capabilities:
+  - cctv
+  - surveillance
+  - structured cabling
+  - networking
+  - lan
+  - wifi
+  - fibre optic
+  - electrical wiring
+  - electrical installation
+  - ups
+  - solar
+  - street lighting
+  - led lighting
+  - access control
+  - fire alarm
+  - data centre
+  - server
+  - earthing
+
+# Any of these in the tender text excludes it outright.
+excluded_keywords:
+  - civil construction
+  - road construction
+  - catering
+  - housekeeping
+  - dredging
+
+states_served: [Telangana, Andhra Pradesh]
+nearby_states: [Karnataka, Maharashtra, Tamil Nadu]
+
+# Rupees
+min_contract_value: 500000        # 5 lakh
+max_contract_value: 20000000      # 2 crore
+turnover: 35000000                # 3.5 crore annual turnover
+years_in_business: 6
+certifications:
+  - ISO 9001
+  - Electrical Contractor Licence Class A
+  - MSME Udyam
+emd_budget: 300000                # 3 lakh

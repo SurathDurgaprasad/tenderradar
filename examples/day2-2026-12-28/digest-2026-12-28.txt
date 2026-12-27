@@ -1,0 +1,37 @@
+tenderradar digest 2026-12-28
+For Brightline Systems & Electricals Pvt Ltd (fictional). 3 new matches.
+
+NEW MATCHES (score 70+)
+ 1. [ 98] Fibre optic and LAN for new court complex (TR-2026-028)
+      Krishnapuram Municipal Council (fictional), Telangana. Value ₹50.00 L, EMD ₹1.00 L
+      Deadline 2027-01-27 (30 days left)
+        Relevance    32.7  Matches 6 capability keyword(s): structured cabling, networking, lan, wifi, fibre optic, ups (TF-IDF similarity 0.27)
+        Location     15.0  Telangana is a served state
+        Value        15.0  Value ₹50.00 L is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹1.00 Cr, 6 >= 3 years, certifications: ISO 9001
+        Deadline     10.0  30 days left (>= 7 needed)
+        EMD          10.0  EMD ₹1.00 L within budget ₹3.00 L
+ 2. [ 92] Street lighting maintenance contract, value undisclosed (TR-2026-029)
+      Tungabhadra Power Distribution Co. (fictional), Andhra Pradesh. Value not disclosed, EMD not disclosed
+      Deadline 2027-01-26 (29 days left)
+        Relevance    35.0  Matches 3 capability keyword(s): electrical installation, street lighting, earthing (TF-IDF similarity 0.36)
+        Location     15.0  Andhra Pradesh is a served state
+        Value         7.5  Estimated value not disclosed (neutral)
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹50.00 L, 6 >= 3 years, certifications: Electrical Contractor Licence Class A
+        Deadline     10.0  29 days left (>= 7 needed)
+        EMD          10.0  No EMD required (or exempt)
+ 3. [ 92] Server room CCTV and access control (TR-2026-030)
+      Coastal Ports Trust of Ravipatnam (fictional), Tamil Nadu. Value ₹25.00 L, EMD ₹50,000
+      Deadline 2027-01-23 (26 days left)
+        Relevance    35.0  Matches 4 capability keyword(s): cctv, access control, fire alarm, server (TF-IDF similarity 0.39)
+        Location      7.5  Tamil Nadu is a nearby (not primary) state
+        Value        15.0  Value ₹25.00 L is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹50.00 L, 6 >= 2 years, certifications: none required
+        Deadline     10.0  26 days left (>= 7 needed)
+        EMD          10.0  EMD ₹50,000 within budget ₹3.00 L
+
+NEAR MISSES
+  None today.
+
+30 tenders published by 2026-12-28 were checked: 3 new matches, 0 near misses, 17 already reported earlier, 3 expired, 2 excluded by keyword, 5 below 40.
+Generated locally by tenderradar. Not emailed.

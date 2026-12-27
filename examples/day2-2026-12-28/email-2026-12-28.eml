@@ -1,0 +1,311 @@
+Subject: tenderradar digest 2026-12-28 (3 new matches)
+From: tenderradar@example.com
+To: bids@example.com
+Date: Mon, 28 Dec 2026 07:00:00 +0000
+X-Tenderradar-Not-Sent: true
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2175810019444350530=="
+
+--===============2175810019444350530==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+tenderradar digest 2026-12-28
+For Brightline Systems & Electricals Pvt Ltd (fictional). 3 new matches.
+
+NEW MATCHES (score 70+)
+ 1. [ 98] Fibre optic and LAN for new court complex (TR-2026-028)
+      Krishnapuram Municipal Council (fictional), Telangana. Value =E2=82=B95=
+0.00 L, EMD =E2=82=B91.00 L
+      Deadline 2027-01-27 (30 days left)
+        Relevance    32.7  Matches 6 capability keyword(s): structured cablin=
+g, networking, lan, wifi, fibre optic, ups (TF-IDF similarity 0.27)
+        Location     15.0  Telangana is a served state
+        Value        15.0  Value =E2=82=B950.00 L is within target band =E2=
+=82=B95.00 L-=E2=82=B92.00 Cr
+        Eligibility  15.0  Eligible: turnover =E2=82=B93.50 Cr >=3D =E2=82=B9=
+1.00 Cr, 6 >=3D 3 years, certifications: ISO 9001
+        Deadline     10.0  30 days left (>=3D 7 needed)
+        EMD          10.0  EMD =E2=82=B91.00 L within budget =E2=82=B93.00 L
+ 2. [ 92] Street lighting maintenance contract, value undisclosed (TR-2026-02=
+9)
+      Tungabhadra Power Distribution Co. (fictional), Andhra Pradesh. Value n=
+ot disclosed, EMD not disclosed
+      Deadline 2027-01-26 (29 days left)
+        Relevance    35.0  Matches 3 capability keyword(s): electrical instal=
+lation, street lighting, earthing (TF-IDF similarity 0.36)
+        Location     15.0  Andhra Pradesh is a served state
+        Value         7.5  Estimated value not disclosed (neutral)
+        Eligibility  15.0  Eligible: turnover =E2=82=B93.50 Cr >=3D =E2=82=B9=
+50.00 L, 6 >=3D 3 years, certifications: Electrical Contractor Licence Class A
+        Deadline     10.0  29 days left (>=3D 7 needed)
+        EMD          10.0  No EMD required (or exempt)
+ 3. [ 92] Server room CCTV and access control (TR-2026-030)
+      Coastal Ports Trust of Ravipatnam (fictional), Tamil Nadu. Value =E2=82=
+=B925.00 L, EMD =E2=82=B950,000
+      Deadline 2027-01-23 (26 days left)
+        Relevance    35.0  Matches 4 capability keyword(s): cctv, access cont=
+rol, fire alarm, server (TF-IDF similarity 0.39)
+        Location      7.5  Tamil Nadu is a nearby (not primary) state
+        Value        15.0  Value =E2=82=B925.00 L is within target band =E2=
+=82=B95.00 L-=E2=82=B92.00 Cr
+        Eligibility  15.0  Eligible: turnover =E2=82=B93.50 Cr >=3D =E2=82=B9=
+50.00 L, 6 >=3D 2 years, certifications: none required
+        Deadline     10.0  26 days left (>=3D 7 needed)
+        EMD          10.0  EMD =E2=82=B950,000 within budget =E2=82=B93.00 L
+
+NEAR MISSES
+  None today.
+
+30 tenders published by 2026-12-28 were checked: 3 new matches, 0 near misses=
+, 17 already reported earlier, 3 expired, 2 excluded by keyword, 5 below 40.
+Generated locally by tenderradar. Not emailed.
+
+--===============2175810019444350530==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>tenderradar digest 2026-12-28</title>
+<style>
+:root{--paper:#EEF1F4;--sheet:#FFFFFF;--ink:#1B2A3A;--muted:#5A6878;--rule:#D=
+3DAE2;
+--urgent:#F2B705;--fail:#B3261E;
+--c-relevance:#2F5DA8;--c-location:#3B8B5A;--c-value:#B08A12;--c-eligibility:=
+#7A4FA0;--c-deadline:#C2581C;--c-emd:#5C6B7A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Segoe =
+UI",system-ui,-apple-system,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:40px 24px 64px}
+.num,h1,h2,.score,.days{font-family:Bahnschrift,"DIN Alternate","Arial Narrow=
+",sans-serif;font-variant-numeric:tabular-nums}
+header{padding-bottom:24px;border-bottom:3px solid var(--ink);margin-bottom:3=
+2px}
+h1{font-size:44px;line-height:1.05;font-weight:600;margin:0 0 4px;letter-spac=
+ing:-.5px;font-stretch:condensed}
+.for{color:var(--muted);margin:0 0 16px}
+.summary{font-size:22px;margin:0}
+h2{font-size:24px;font-weight:600;margin:40px 0 4px}
+.hint{color:var(--muted);margin:0 0 16px;font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--m=
+uted);margin:0 0 16px;padding:0;list-style:none}
+.legend li::before{content:"";display:inline-block;width:10px;height:10px;bor=
+der-radius:2px;margin-right:6px;background:var(--sw);vertical-align:-1px}
+.tender{display:grid;grid-template-columns:72px 1fr 64px;gap:0 20px;backgroun=
+d:var(--sheet);padding:20px 20px 16px;margin:0 0 12px;border-left:6px solid t=
+ransparent;border-radius:3px}
+.tender.urgent{border-left-color:var(--urgent)}
+.tender>*{min-width:0}
+.title,.meta{overflow-wrap:anywhere}
+.ref{white-space:nowrap}
+.days{text-align:center;line-height:1}
+.days b{display:block;font-size:40px;font-weight:600}
+.days span{font-size:12px;color:var(--muted)}
+.tender.urgent .days b{color:#8A6500}
+.title{font-size:18px;font-weight:600;margin:0 0 4px;line-height:1.3}
+.meta{margin:0;color:var(--muted);font-size:14px}
+.meta strong{color:var(--ink);font-weight:600}
+.flag{display:inline-block;background:var(--urgent);color:var(--ink);font-siz=
+e:12px;font-weight:700;padding:1px 8px;border-radius:2px;margin-left:6px;vert=
+ical-align:2px}
+.score{text-align:right;font-size:36px;font-weight:600;line-height:1}
+.score small{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.bar{grid-column:2/4;display:flex;height:10px;margin:14px 0 0;background:var(=
+--paper);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%}
+details{grid-column:2/4;margin-top:8px;font-size:14px}
+summary{cursor:pointer;color:var(--c-relevance);font-weight:600}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--urgent);outline=
+-offset:2px}
+.why{width:100%;border-collapse:collapse;margin-top:8px}
+.why td{padding:5px 8px 5px 0;border-top:1px solid var(--rule);vertical-align=
+:top}
+.why td.pts{white-space:nowrap;text-align:right;font-family:Bahnschrift,sans-=
+serif;font-variant-numeric:tabular-nums}
+.why td.name{white-space:nowrap}
+.why td.name::before{content:"";display:inline-block;width:8px;height:8px;bor=
+der-radius:2px;margin-right:6px;background:var(--sw)}
+.misses{list-style:none;margin:0;padding:0}
+.misses li{background:var(--sheet);padding:14px 20px;margin-bottom:8px;border=
+-radius:3px;display:grid;grid-template-columns:1fr auto;gap:2px 16px}
+.misses li.urgent{box-shadow:inset 6px 0 0 var(--urgent)}
+.misses .title{font-size:16px}
+.misses .potential{font-family:Bahnschrift,sans-serif;color:var(--muted);text=
+-align:right;font-size:14px}
+.misses .reason{grid-column:1/3;margin:2px 0 0;font-size:14px}
+.misses .reason b{color:var(--fail)}
+.empty{background:var(--sheet);padding:20px;border-radius:3px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);colo=
+r:var(--muted);font-size:13px}
+@media (max-width:560px){h1{font-size:34px}.tender{grid-template-columns:52px=
+ 1fr;padding:16px}
+.score{grid-column:2;text-align:left;font-size:28px;margin-top:8px}.score sma=
+ll{display:inline;margin-left:6px}
+.bar,details{grid-column:1/3}.days b{font-size:30px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:=
+none!important}}
+</style>
+</head>
+<body>
+<div class=3D"wrap">
+<header>
+  <h1>Monday 28 December 2026</h1>
+  <p class=3D"for">Tender digest for Brightline Systems &amp; Electricals Pvt=
+ Ltd (fictional), 2026-12-28</p>
+  <p class=3D"summary">3 new matches.</p>
+</header>
+<main>
+<section aria-labelledby=3D"m">
+  <h2 id=3D"m">New matches</h2>
+  <p class=3D"hint">Scored 70 or more. Amber edge means it closes within a we=
+ek.</p>
+  <ul class=3D"legend" aria-label=3D"Score colours"><li style=3D"--sw:var(--c=
+-relevance)">Relevance</li><li style=3D"--sw:var(--c-location)">Location</li>=
+<li style=3D"--sw:var(--c-value)">Value</li><li style=3D"--sw:var(--c-eligibi=
+lity)">Eligibility</li><li style=3D"--sw:var(--c-deadline)">Deadline</li><li =
+style=3D"--sw:var(--c-emd)">EMD</li></ul>
+ =20
+<article class=3D"tender" id=3D"TR-2026-028">
+  <div class=3D"days"><b>30</b><span>days left</span></div>
+  <div>
+    <p class=3D"title">Fibre optic and LAN for new court complex</p>
+    <p class=3D"meta">Krishnapuram Municipal Council (fictional), Krishnapura=
+m, Telangana</p>
+    <p class=3D"meta">Value <strong>=E2=82=B950.00 L</strong>, EMD <strong>=
+=E2=82=B91.00 L</strong>, due <strong>27 Jan 2027</strong>, <span class=3D"re=
+f">ref TR-2026-028</span></p>
+  </div>
+  <div class=3D"score">98<small>of 100</small></div>
+  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 33=
+, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"wid=
+th:32.72%;background:var(--c-relevance)" title=3D"Relevance 32.7"></i><i styl=
+e=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i><=
+i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><=
+i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility=
+ 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"De=
+adline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"E=
+MD 10.0"></i></div>
+  <details><summary>Why this score</summary>
+    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
+ce)">Relevance</td><td class=3D"pts">32.7 of 35</td><td>Matches 6 capability =
+keyword(s): structured cabling, networking, lan, wifi, fibre optic, ups (TF-I=
+DF similarity 0.27)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-loc=
+ation)">Location</td><td class=3D"pts">15.0 of 15</td><td>Telangana is a serv=
+ed state</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value<=
+/td><td class=3D"pts">15.0 of 15</td><td>Value =E2=82=B950.00 L is within tar=
+get band =E2=82=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" sty=
+le=3D"--sw:var(--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15=
+</td><td>Eligible: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B91.00 Cr, 6 &gt;=
+=3D 3 years, certifications: ISO 9001</td></tr><tr><td class=3D"name" style=
+=3D"--sw:var(--c-deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td=
+>30 days left (&gt;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--s=
+w:var(--c-emd)">EMD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B91.0=
+0 L within budget =E2=82=B93.00 L</td></tr></table>
+    <p class=3D"meta">Contact tenders-28@example.com, +91 90000 00028</p>
+  </details>
+</article>
+<article class=3D"tender" id=3D"TR-2026-029">
+  <div class=3D"days"><b>29</b><span>days left</span></div>
+  <div>
+    <p class=3D"title">Street lighting maintenance contract, value undisclose=
+d</p>
+    <p class=3D"meta">Tungabhadra Power Distribution Co. (fictional), Hosapur=
+am, Andhra Pradesh</p>
+    <p class=3D"meta">Value <strong>not disclosed</strong>, EMD <strong>not d=
+isclosed</strong>, due <strong>26 Jan 2027</strong>, <span class=3D"ref">ref =
+TR-2026-029</span></p>
+  </div>
+  <div class=3D"score">92<small>of 100</small></div>
+  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 35=
+, Location 15, Value 8, Eligibility 15, Deadline 10, EMD 10"><i style=3D"widt=
+h:35.00%;background:var(--c-relevance)" title=3D"Relevance 35.0"></i><i style=
+=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i><i=
+ style=3D"width:7.50%;background:var(--c-value)" title=3D"Value 7.5"></i><i s=
+tyle=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility 15=
+.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"Deadl=
+ine 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"EMD =
+10.0"></i></div>
+  <details><summary>Why this score</summary>
+    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
+ce)">Relevance</td><td class=3D"pts">35.0 of 35</td><td>Matches 3 capability =
+keyword(s): electrical installation, street lighting, earthing (TF-IDF simila=
+rity 0.36)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-location)">L=
+ocation</td><td class=3D"pts">15.0 of 15</td><td>Andhra Pradesh is a served s=
+tate</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value</td>=
+<td class=3D"pts">7.5 of 15</td><td>Estimated value not disclosed (neutral)</=
+td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-eligibility)">Eligibilit=
+y</td><td class=3D"pts">15.0 of 15</td><td>Eligible: turnover =E2=82=B93.50 C=
+r &gt;=3D =E2=82=B950.00 L, 6 &gt;=3D 3 years, certifications: Electrical Con=
+tractor Licence Class A</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c=
+-deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td>29 days left (&=
+gt;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-emd)">=
+EMD</td><td class=3D"pts">10.0 of 10</td><td>No EMD required (or exempt)</td>=
+</tr></table>
+    <p class=3D"meta">Contact tenders-29@example.com, +91 90000 00029</p>
+  </details>
+</article>
+<article class=3D"tender" id=3D"TR-2026-030">
+  <div class=3D"days"><b>26</b><span>days left</span></div>
+  <div>
+    <p class=3D"title">Server room CCTV and access control</p>
+    <p class=3D"meta">Coastal Ports Trust of Ravipatnam (fictional), Ravipatn=
+am, Tamil Nadu</p>
+    <p class=3D"meta">Value <strong>=E2=82=B925.00 L</strong>, EMD <strong>=
+=E2=82=B950,000</strong>, due <strong>23 Jan 2027</strong>, <span class=3D"re=
+f">ref TR-2026-030</span></p>
+  </div>
+  <div class=3D"score">92<small>of 100</small></div>
+  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 35=
+, Location 8, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"widt=
+h:35.00%;background:var(--c-relevance)" title=3D"Relevance 35.0"></i><i style=
+=3D"width:7.50%;background:var(--c-location)" title=3D"Location 7.5"></i><i s=
+tyle=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><i s=
+tyle=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility 15=
+.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"Deadl=
+ine 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"EMD =
+10.0"></i></div>
+  <details><summary>Why this score</summary>
+    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
+ce)">Relevance</td><td class=3D"pts">35.0 of 35</td><td>Matches 4 capability =
+keyword(s): cctv, access control, fire alarm, server (TF-IDF similarity 0.39)=
+</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-location)">Location</t=
+d><td class=3D"pts">7.5 of 15</td><td>Tamil Nadu is a nearby (not primary) st=
+ate</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value</td><=
+td class=3D"pts">15.0 of 15</td><td>Value =E2=82=B925.00 L is within target b=
+and =E2=82=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D=
+"--sw:var(--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15</td>=
+<td>Eligible: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B950.00 L, 6 &gt;=3D 2=
+ years, certifications: none required</td></tr><tr><td class=3D"name" style=
+=3D"--sw:var(--c-deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td=
+>26 days left (&gt;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--s=
+w:var(--c-emd)">EMD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B950,=
+000 within budget =E2=82=B93.00 L</td></tr></table>
+    <p class=3D"meta">Contact tenders-30@example.com, +91 90000 00030</p>
+  </details>
+</article>
+</section>
+<section aria-labelledby=3D"n">
+  <h2 id=3D"n">Near misses</h2>
+  <p class=3D"hint">Relevant tenders that failed a rule or scored between 40 =
+and 69.</p>
+  <p class=3D"empty">No near misses today.</p>
+</section>
+</main>
+<footer>
+  <p>30 tenders published by 2026-12-28 were checked: 3 new matches, 0 near m=
+isses, 17 already reported earlier, 3 expired, 2 excluded by keyword, 5 below=
+ 40.</p>
+  <p>Generated locally by tenderradar from sample data. This digest was writt=
+en to a file and not emailed.</p>
+</footer>
+</div>
+</body>
+</html>
+
+--===============2175810019444350530==--

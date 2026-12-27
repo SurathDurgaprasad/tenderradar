@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+# runtime output and dedup state (examples/ is committed on purpose)
+out/
+state/
+*.sqlite3
+# secrets
+.env

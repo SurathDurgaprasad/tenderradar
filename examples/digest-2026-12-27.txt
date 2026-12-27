@@ -1,0 +1,99 @@
+tenderradar digest 2026-12-27
+For Brightline Systems & Electricals Pvt Ltd (fictional). 8 new matches, 2 closing within a week.
+
+NEW MATCHES (score 70+)
+ 1. [100] Structured cabling and LAN upgrade for district hospital (TR-2026-002)
+      Kondapalli District Hospital Society (fictional), Andhra Pradesh. Value ₹32.00 L, EMD ₹64,000
+      Deadline 2027-01-15 (19 days left)
+        Relevance    35.0  Matches 6 capability keyword(s): structured cabling, networking, lan, wifi, ups, server (TF-IDF similarity 0.36)
+        Location     15.0  Andhra Pradesh is a served state
+        Value        15.0  Value ₹32.00 L is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹1.00 Cr, 6 >= 3 years, certifications: ISO 9001
+        Deadline     10.0  19 days left (>= 7 needed)
+        EMD          10.0  EMD ₹64,000 within budget ₹3.00 L
+ 2. [100] Data centre power and UPS refresh (TR-2026-005)
+      Nallamala Institute of Technology (fictional), Telangana. Value ₹65.00 L, EMD ₹1.30 L
+      Deadline 2027-01-10 (14 days left)
+        Relevance    35.0  Matches 5 capability keyword(s): electrical installation, ups, data centre, server, earthing (TF-IDF similarity 0.36)
+        Location     15.0  Telangana is a served state
+        Value        15.0  Value ₹65.00 L is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹2.00 Cr, 6 >= 4 years, certifications: ISO 9001
+        Deadline     10.0  14 days left (>= 7 needed)
+        EMD          10.0  EMD ₹1.30 L within budget ₹3.00 L
+ 3. [ 96] Supply, installation and commissioning of CCTV surveillance for 40 junctions (TR-2026-001)
+      Sundarnagar Smart City Corporation (fictional), Telangana. Value ₹85.00 L, EMD ₹1.70 L
+      Deadline 2027-01-22 (26 days left)
+        Relevance    30.8  Matches 3 capability keyword(s): cctv, surveillance, fibre optic (TF-IDF similarity 0.21)
+        Location     15.0  Telangana is a served state
+        Value        15.0  Value ₹85.00 L is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹2.00 Cr, 6 >= 3 years, certifications: ISO 9001
+        Deadline     10.0  26 days left (>= 7 needed)
+        EMD          10.0  EMD ₹1.70 L within budget ₹3.00 L
+ 4. [ 95] Electrical wiring and LED lighting retrofit, 12 school buildings (TR-2026-003)  URGENT
+      Krishnapuram Municipal Council (fictional), Telangana. Value ₹48.00 L, EMD ₹96,000
+      Deadline 2026-12-31 (4 days left)
+        Relevance    34.5  Matches 3 capability keyword(s): electrical wiring, led lighting, earthing (TF-IDF similarity 0.33)
+        Location     15.0  Telangana is a served state
+        Value        15.0  Value ₹48.00 L is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹1.50 Cr, 6 >= 5 years, certifications: Electrical Contractor Licence Class A
+        Deadline      5.7  Only 4 day(s) left - penalised (needs 7 days to prepare)
+        EMD          10.0  EMD ₹96,000 within budget ₹3.00 L
+ 5. [ 93] Access control and fire alarm system for administrative block (TR-2026-006)  URGENT
+      Seshadri Public Library Board (fictional), Telangana. Value ₹19.00 L, EMD ₹38,000
+      Deadline 2026-12-30 (3 days left)
+        Relevance    33.8  Matches 3 capability keyword(s): cctv, access control, fire alarm (TF-IDF similarity 0.31)
+        Location     15.0  Telangana is a served state
+        Value        15.0  Value ₹19.00 L is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹50.00 L, 6 >= 2 years, certifications: none required
+        Deadline      4.3  Only 3 day(s) left - penalised (needs 7 days to prepare)
+        EMD          10.0  EMD ₹38,000 within budget ₹3.00 L
+ 6. [ 92] Solar street lighting along municipal ring corridor (TR-2026-004)
+      Godavari Valley Water Board (fictional), Andhra Pradesh. Value ₹1.20 Cr, EMD ₹2.40 L
+      Deadline 2027-01-30 (34 days left)
+        Relevance    26.8  Matches 2 capability keyword(s): solar, street lighting (TF-IDF similarity 0.36)
+        Location     15.0  Andhra Pradesh is a served state
+        Value        15.0  Value ₹1.20 Cr is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹3.00 Cr, 6 >= 5 years, certifications: Electrical Contractor Licence Class A
+        Deadline     10.0  34 days left (>= 7 needed)
+        EMD          10.0  EMD ₹2.40 L within budget ₹3.00 L
+ 7. [ 90] Pan-India rollout of branch CCTV and networking kits (TR-2026-008)
+      Vindhya Cooperative Bank Federation (fictional), Pan-India. Value ₹1.50 Cr, EMD ₹2.50 L
+      Deadline 2027-02-05 (40 days left)
+        Relevance    28.4  Matches 3 capability keyword(s): cctv, networking, ups (TF-IDF similarity 0.13)
+        Location     11.2  Pan-India tender: executable from served states
+        Value        15.0  Value ₹1.50 Cr is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹3.00 Cr, 6 >= 5 years, certifications: ISO 9001
+        Deadline     10.0  40 days left (>= 7 needed)
+        EMD          10.0  EMD ₹2.50 L within budget ₹3.00 L
+ 8. [ 89] Campus wifi and fibre optic ring (TR-2026-007)
+      Palmyra Agricultural University (fictional), Karnataka. Value ₹90.00 L, EMD ₹1.80 L
+      Deadline 2027-01-25 (29 days left)
+        Relevance    32.0  Matches 4 capability keyword(s): networking, lan, wifi, fibre optic (TF-IDF similarity 0.25)
+        Location      7.5  Karnataka is a nearby (not primary) state
+        Value        15.0  Value ₹90.00 L is within target band ₹5.00 L-₹2.00 Cr
+        Eligibility  15.0  Eligible: turnover ₹3.50 Cr >= ₹2.50 Cr, 6 >= 5 years, certifications: ISO 9001
+        Deadline     10.0  29 days left (>= 7 needed)
+        EMD          10.0  EMD ₹1.80 L within budget ₹3.00 L
+
+NEAR MISSES
+  - Port-wide CCTV surveillance upgrade (TR-2026-012) score 0, potential 87
+    Why not: EMD ₹4.50 L exceeds budget ₹3.00 L
+  - Smart city command centre: CCTV, networking and data centre (TR-2026-009) score 0, potential 84
+    Why not: Turnover ₹3.50 Cr is below required ₹10.00 Cr
+  - Substation-adjacent electrical installation and earthing (TR-2026-011) score 0, potential 84
+    Why not: 6 years in business; 10 years required
+  - Secure LAN and server room for revenue records office (TR-2026-010) score 0, potential 82
+    Why not: Missing certification(s): ISO 27001
+  - Hostel electrical wiring and solar water heating (TR-2026-013) score 0, potential 82  URGENT
+    Why not: Turnover ₹3.50 Cr is below required ₹4.00 Cr
+  - Minor electrical repairs in staff quarters (TR-2026-015) score 68, potential 68
+    Why not: Scored 68, below the match threshold. Weakest area: Value ₹1.80 L is below minimum ₹5.00 L
+  - Wifi hotspots in bus stations, western region (TR-2026-016) score 64, potential 64
+    Why not: Scored 64, below the match threshold. Weakest area: Gujarat is outside the served regions
+  - UPS batteries replacement (TR-2026-017) score 62, potential 62  URGENT
+    Why not: Scored 62, below the match threshold. Weakest area: Only 2 day(s) left - penalised (needs 7 days to prepare)
+  - CCTV for bus depots (TR-2026-014) score 60, potential 60
+    Why not: Scored 60, below the match threshold. Weakest area: Punjab is outside the served regions
+
+27 tenders published by 2026-12-27 were checked: 8 new matches, 9 near misses, 0 already reported earlier, 3 expired, 2 excluded by keyword, 5 below 40.
+Generated locally by tenderradar. Not emailed.

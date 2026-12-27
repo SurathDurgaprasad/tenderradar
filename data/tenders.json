@@ -1,0 +1,633 @@
+[
+  {
+    "id": "TR-2026-001",
+    "title": "Supply, installation and commissioning of CCTV surveillance for 40 junctions",
+    "issuing_body": "Sundarnagar Smart City Corporation (fictional)",
+    "category": "IT & Security",
+    "location": "Telangana",
+    "city": "Sundarnagar",
+    "estimated_value": 8500000,
+    "emd": 170000,
+    "published": "2026-12-20",
+    "deadline": "2027-01-22",
+    "eligibility": {
+      "min_turnover": 20000000,
+      "min_years": 3,
+      "certifications": [
+        "ISO 9001"
+      ]
+    },
+    "description": "IP CCTV cameras, PoE switches, fibre optic backbone and a control-room video wall. Five-year AMC.",
+    "contact_email": "tenders-01@example.com",
+    "contact_phone": "+91 90000 00001"
+  },
+  {
+    "id": "TR-2026-002",
+    "title": "Structured cabling and LAN upgrade for district hospital",
+    "issuing_body": "Kondapalli District Hospital Society (fictional)",
+    "category": "IT Networking",
+    "location": "Andhra Pradesh",
+    "city": "Kondapalli",
+    "estimated_value": 3200000,
+    "emd": 64000,
+    "published": "2026-12-22",
+    "deadline": "2027-01-15",
+    "eligibility": {
+      "min_turnover": 10000000,
+      "min_years": 3,
+      "certifications": [
+        "ISO 9001"
+      ]
+    },
+    "description": "Cat6A structured cabling, 600 nodes, networking racks, wifi access points and UPS for server room.",
+    "contact_email": "tenders-02@example.com",
+    "contact_phone": "+91 90000 00002"
+  },
+  {
+    "id": "TR-2026-003",
+    "title": "Electrical wiring and LED lighting retrofit, 12 school buildings",
+    "issuing_body": "Krishnapuram Municipal Council (fictional)",
+    "category": "Electrical",
+    "location": "Telangana",
+    "city": "Krishnapuram",
+    "estimated_value": 4800000,
+    "emd": 96000,
+    "published": "2026-12-24",
+    "deadline": "2026-12-31",
+    "eligibility": {
+      "min_turnover": 15000000,
+      "min_years": 5,
+      "certifications": [
+        "Electrical Contractor Licence Class A"
+      ]
+    },
+    "description": "Rewiring, distribution boards, earthing and LED lighting with occupancy sensors.",
+    "contact_email": "tenders-03@example.com",
+    "contact_phone": "+91 90000 00003"
+  },
+  {
+    "id": "TR-2026-004",
+    "title": "Solar street lighting along municipal ring corridor",
+    "issuing_body": "Godavari Valley Water Board (fictional)",
+    "category": "Electrical",
+    "location": "Andhra Pradesh",
+    "city": "Rajavaram",
+    "estimated_value": 12000000,
+    "emd": 240000,
+    "published": "2026-12-21",
+    "deadline": "2027-01-30",
+    "eligibility": {
+      "min_turnover": 30000000,
+      "min_years": 5,
+      "certifications": [
+        "Electrical Contractor Licence Class A"
+      ]
+    },
+    "description": "Supply and erection of 450 solar street lighting poles with LED luminaires and remote monitoring.",
+    "contact_email": "tenders-04@example.com",
+    "contact_phone": "+91 90000 00004"
+  },
+  {
+    "id": "TR-2026-005",
+    "title": "Data centre power and UPS refresh",
+    "issuing_body": "Nallamala Institute of Technology (fictional)",
+    "category": "Electrical & IT",
+    "location": "Telangana",
+    "city": "Nallamala",
+    "estimated_value": 6500000,
+    "emd": 130000,
+    "published": "2026-12-23",
+    "deadline": "2027-01-10",
+    "eligibility": {
+      "min_turnover": 20000000,
+      "min_years": 4,
+      "certifications": [
+        "ISO 9001"
+      ]
+    },
+    "description": "Modular UPS 2x120 kVA, server rack power distribution, earthing pits and data centre electrical installation.",
+    "contact_email": "tenders-05@example.com",
+    "contact_phone": "+91 90000 00005"
+  },
+  {
+    "id": "TR-2026-006",
+    "title": "Access control and fire alarm system for administrative block",
+    "issuing_body": "Seshadri Public Library Board (fictional)",
+    "category": "Security Systems",
+    "location": "Telangana",
+    "city": "Seshadripet",
+    "estimated_value": 1900000,
+    "emd": 38000,
+    "published": "2026-12-26",
+    "deadline": "2026-12-30",
+    "eligibility": {
+      "min_turnover": 5000000,
+      "min_years": 2,
+      "certifications": []
+    },
+    "description": "Biometric access control, addressable fire alarm panel and CCTV for the reading halls.",
+    "contact_email": "tenders-06@example.com",
+    "contact_phone": "+91 90000 00006"
+  },
+  {
+    "id": "TR-2026-007",
+    "title": "Campus wifi and fibre optic ring",
+    "issuing_body": "Palmyra Agricultural University (fictional)",
+    "category": "IT Networking",
+    "location": "Karnataka",
+    "city": "Palmyra Nagar",
+    "estimated_value": 9000000,
+    "emd": 180000,
+    "published": "2026-12-19",
+    "deadline": "2027-01-25",
+    "eligibility": {
+      "min_turnover": 25000000,
+      "min_years": 5,
+      "certifications": [
+        "ISO 9001"
+      ]
+    },
+    "description": "Outdoor wifi, fibre optic ring across 14 buildings, core networking switches and LAN integration.",
+    "contact_email": "tenders-07@example.com",
+    "contact_phone": "+91 90000 00007"
+  },
+  {
+    "id": "TR-2026-008",
+    "title": "Pan-India rollout of branch CCTV and networking kits",
+    "issuing_body": "Vindhya Cooperative Bank Federation (fictional)",
+    "category": "IT & Security",
+    "location": "Pan-India",
+    "city": "",
+    "estimated_value": 15000000,
+    "emd": 250000,
+    "published": "2026-12-25",
+    "deadline": "2027-02-05",
+    "eligibility": {
+      "min_turnover": 30000000,
+      "min_years": 5,
+      "certifications": [
+        "ISO 9001"
+      ]
+    },
+    "description": "Standard CCTV kit, small-office networking and UPS for 220 branches; regional installation teams.",
+    "contact_email": "tenders-08@example.com",
+    "contact_phone": "+91 90000 00008"
+  },
+  {
+    "id": "TR-2026-009",
+    "title": "Smart city command centre: CCTV, networking and data centre",
+    "issuing_body": "Sundarnagar Smart City Corporation (fictional)",
+    "category": "IT & Security",
+    "location": "Telangana",
+    "city": "Sundarnagar",
+    "estimated_value": 18000000,
+    "emd": 280000,
+    "published": "2026-12-22",
+    "deadline": "2027-01-28",
+    "eligibility": {
+      "min_turnover": 100000000,
+      "min_years": 5,
+      "certifications": [
+        "ISO 9001"
+      ]
+    },
+    "description": "Integrated command centre with CCTV analytics, data centre, server farm and fibre optic network.",
+    "contact_email": "tenders-09@example.com",
+    "contact_phone": "+91 90000 00009"
+  },
+  {
+    "id": "TR-2026-010",
+    "title": "Secure LAN and server room for revenue records office",
+    "issuing_body": "Krishnapuram Municipal Council (fictional)",
+    "category": "IT Networking",
+    "location": "Telangana",
+    "city": "Krishnapuram",
+    "estimated_value": 2700000,
+    "emd": 54000,
+    "published": "2026-12-24",
+    "deadline": "2027-01-18",
+    "eligibility": {
+      "min_turnover": 5000000,
+      "min_years": 3,
+      "certifications": [
+        "ISO 9001",
+        "ISO 27001"
+      ]
+    },
+    "description": "Structured cabling, networking, server rack and UPS. Bidder must hold ISO 27001.",
+    "contact_email": "tenders-10@example.com",
+    "contact_phone": "+91 90000 00010"
+  },
+  {
+    "id": "TR-2026-011",
+    "title": "Substation-adjacent electrical installation and earthing",
+    "issuing_body": "Tungabhadra Power Distribution Co. (fictional)",
+    "category": "Electrical",
+    "location": "Andhra Pradesh",
+    "city": "Hosapuram",
+    "estimated_value": 7500000,
+    "emd": 150000,
+    "published": "2026-12-23",
+    "deadline": "2027-01-20",
+    "eligibility": {
+      "min_turnover": 20000000,
+      "min_years": 10,
+      "certifications": [
+        "Electrical Contractor Licence Class A"
+      ]
+    },
+    "description": "HT/LT electrical installation, earthing grid and LED lighting for a 33 kV yard. 10 years experience.",
+    "contact_email": "tenders-11@example.com",
+    "contact_phone": "+91 90000 00011"
+  },
+  {
+    "id": "TR-2026-012",
+    "title": "Port-wide CCTV surveillance upgrade",
+    "issuing_body": "Coastal Ports Trust of Ravipatnam (fictional)",
+    "category": "IT & Security",
+    "location": "Andhra Pradesh",
+    "city": "Ravipatnam",
+    "estimated_value": 19500000,
+    "emd": 450000,
+    "published": "2026-12-21",
+    "deadline": "2027-01-29",
+    "eligibility": {
+      "min_turnover": 25000000,
+      "min_years": 5,
+      "certifications": [
+        "ISO 9001"
+      ]
+    },
+    "description": "Thermal and PTZ CCTV, fibre optic backhaul and surveillance control room. EMD 4.5 lakh.",
+    "contact_email": "tenders-12@example.com",
+    "contact_phone": "+91 90000 00012"
+  },
+  {
+    "id": "TR-2026-013",
+    "title": "Hostel electrical wiring and solar water heating",
+    "issuing_body": "Nallamala Institute of Technology (fictional)",
+    "category": "Electrical",
+    "location": "Telangana",
+    "city": "Nallamala",
+    "estimated_value": 3900000,
+    "emd": 78000,
+    "published": "2026-12-26",
+    "deadline": "2027-01-02",
+    "eligibility": {
+      "min_turnover": 40000000,
+      "min_years": 3,
+      "certifications": [
+        "Electrical Contractor Licence Class A"
+      ]
+    },
+    "description": "Electrical wiring, solar water heaters and LED lighting for three hostels. Turnover 4 crore.",
+    "contact_email": "tenders-13@example.com",
+    "contact_phone": "+91 90000 00013"
+  },
+  {
+    "id": "TR-2026-014",
+    "title": "CCTV for bus depots",
+    "issuing_body": "Vindhya State Transport Undertaking (fictional)",
+    "category": "IT & Security",
+    "location": "Punjab",
+    "city": "Vindhyagarh",
+    "estimated_value": 2000000,
+    "emd": 40000,
+    "published": "2026-12-20",
+    "deadline": "2027-01-14",
+    "eligibility": {
+      "min_turnover": 5000000,
+      "min_years": 2,
+      "certifications": []
+    },
+    "description": "CCTV cameras and NVRs for 18 bus depots.",
+    "contact_email": "tenders-14@example.com",
+    "contact_phone": "+91 90000 00014"
+  },
+  {
+    "id": "TR-2026-015",
+    "title": "Minor electrical repairs in staff quarters",
+    "issuing_body": "Seshadri Public Library Board (fictional)",
+    "category": "Electrical",
+    "location": "Telangana",
+    "city": "Seshadripet",
+    "estimated_value": 180000,
+    "emd": 0,
+    "published": "2026-12-26",
+    "deadline": "2027-01-08",
+    "eligibility": {
+      "min_turnover": 0,
+      "min_years": 0,
+      "certifications": []
+    },
+    "description": "Replacement of switches and electrical wiring in 6 quarters.",
+    "contact_email": "tenders-15@example.com",
+    "contact_phone": "+91 90000 00015"
+  },
+  {
+    "id": "TR-2026-016",
+    "title": "Wifi hotspots in bus stations, western region",
+    "issuing_body": "Vindhya State Transport Undertaking (fictional)",
+    "category": "IT Networking",
+    "location": "Gujarat",
+    "city": "Vindhyagarh",
+    "estimated_value": 30000000,
+    "emd": 290000,
+    "published": "2026-12-24",
+    "deadline": "2027-02-01",
+    "eligibility": {
+      "min_turnover": 20000000,
+      "min_years": 3,
+      "certifications": []
+    },
+    "description": "Public wifi hotspots and networking backhaul for 60 bus stations.",
+    "contact_email": "tenders-16@example.com",
+    "contact_phone": "+91 90000 00016"
+  },
+  {
+    "id": "TR-2026-017",
+    "title": "UPS batteries replacement",
+    "issuing_body": "Kondapalli District Hospital Society (fictional)",
+    "category": "Electrical",
+    "location": "Maharashtra",
+    "city": "Kondapalli",
+    "estimated_value": 650000,
+    "emd": 13000,
+    "published": "2026-12-27",
+    "deadline": "2026-12-29",
+    "eligibility": {
+      "min_turnover": 1000000,
+      "min_years": 1,
+      "certifications": []
+    },
+    "description": "Replacement of UPS batteries for 4 kVA units.",
+    "contact_email": "tenders-17@example.com",
+    "contact_phone": "+91 90000 00017"
+  },
+  {
+    "id": "TR-2026-018",
+    "title": "LED lighting for stadium",
+    "issuing_body": "Krishnapuram Municipal Council (fictional)",
+    "category": "Electrical",
+    "location": "Telangana",
+    "city": "Krishnapuram",
+    "estimated_value": 5500000,
+    "emd": 110000,
+    "published": "2026-12-01",
+    "deadline": "2026-12-20",
+    "eligibility": {
+      "min_turnover": 10000000,
+      "min_years": 3,
+      "certifications": [
+        "Electrical Contractor Licence Class A"
+      ]
+    },
+    "description": "High-mast LED lighting and electrical installation for the district stadium.",
+    "contact_email": "tenders-18@example.com",
+    "contact_phone": "+91 90000 00018"
+  },
+  {
+    "id": "TR-2026-019",
+    "title": "CCTV for municipal markets",
+    "issuing_body": "Sundarnagar Smart City Corporation (fictional)",
+    "category": "IT & Security",
+    "location": "Telangana",
+    "city": "Sundarnagar",
+    "estimated_value": 2400000,
+    "emd": 48000,
+    "published": "2026-12-05",
+    "deadline": "2026-12-26",
+    "eligibility": {
+      "min_turnover": 5000000,
+      "min_years": 2,
+      "certifications": []
+    },
+    "description": "CCTV and networking for four vegetable markets.",
+    "contact_email": "tenders-19@example.com",
+    "contact_phone": "+91 90000 00019"
+  },
+  {
+    "id": "TR-2026-020",
+    "title": "Networking for panchayat offices",
+    "issuing_body": "Godavari Valley Water Board (fictional)",
+    "category": "IT Networking",
+    "location": "Andhra Pradesh",
+    "city": "Rajavaram",
+    "estimated_value": 1500000,
+    "emd": 30000,
+    "published": "2026-11-28",
+    "deadline": "2026-12-15",
+    "eligibility": {
+      "min_turnover": 3000000,
+      "min_years": 2,
+      "certifications": []
+    },
+    "description": "LAN, structured cabling and wifi for 25 offices.",
+    "contact_email": "tenders-20@example.com",
+    "contact_phone": "+91 90000 00020"
+  },
+  {
+    "id": "TR-2026-021",
+    "title": "Hostel block civil construction with electrical wiring",
+    "issuing_body": "Palmyra Agricultural University (fictional)",
+    "category": "Civil & Electrical",
+    "location": "Telangana",
+    "city": "Palmyra Nagar",
+    "estimated_value": 14000000,
+    "emd": 280000,
+    "published": "2026-12-22",
+    "deadline": "2027-01-24",
+    "eligibility": {
+      "min_turnover": 30000000,
+      "min_years": 5,
+      "certifications": []
+    },
+    "description": "Civil construction of a G+3 hostel including electrical wiring and fire alarm.",
+    "contact_email": "tenders-21@example.com",
+    "contact_phone": "+91 90000 00021"
+  },
+  {
+    "id": "TR-2026-022",
+    "title": "Canteen catering and housekeeping services",
+    "issuing_body": "Nallamala Institute of Technology (fictional)",
+    "category": "Services",
+    "location": "Telangana",
+    "city": "Nallamala",
+    "estimated_value": 3000000,
+    "emd": 60000,
+    "published": "2026-12-23",
+    "deadline": "2027-01-12",
+    "eligibility": {
+      "min_turnover": 5000000,
+      "min_years": 2,
+      "certifications": []
+    },
+    "description": "Catering, housekeeping and CCTV monitoring staff for the campus canteen.",
+    "contact_email": "tenders-22@example.com",
+    "contact_phone": "+91 90000 00022"
+  },
+  {
+    "id": "TR-2026-023",
+    "title": "Supply of laboratory glassware",
+    "issuing_body": "Palmyra Agricultural University (fictional)",
+    "category": "Lab Supplies",
+    "location": "Telangana",
+    "city": "Palmyra Nagar",
+    "estimated_value": 900000,
+    "emd": 18000,
+    "published": "2026-12-21",
+    "deadline": "2027-01-11",
+    "eligibility": {
+      "min_turnover": 2000000,
+      "min_years": 1,
+      "certifications": []
+    },
+    "description": "Beakers, flasks and burettes for soil testing labs.",
+    "contact_email": "tenders-23@example.com",
+    "contact_phone": "+91 90000 00023"
+  },
+  {
+    "id": "TR-2026-024",
+    "title": "Annual printing of examination booklets",
+    "issuing_body": "Seshadri Public Library Board (fictional)",
+    "category": "Printing",
+    "location": "Andhra Pradesh",
+    "city": "Seshadripet",
+    "estimated_value": 1200000,
+    "emd": 24000,
+    "published": "2026-12-22",
+    "deadline": "2027-01-16",
+    "eligibility": {
+      "min_turnover": 2000000,
+      "min_years": 2,
+      "certifications": []
+    },
+    "description": "Printing and binding of 2 lakh examination booklets.",
+    "contact_email": "tenders-24@example.com",
+    "contact_phone": "+91 90000 00024"
+  },
+  {
+    "id": "TR-2026-025",
+    "title": "Desilting of irrigation canals",
+    "issuing_body": "Godavari Valley Water Board (fictional)",
+    "category": "Water Works",
+    "location": "Andhra Pradesh",
+    "city": "Rajavaram",
+    "estimated_value": 8000000,
+    "emd": 160000,
+    "published": "2026-12-20",
+    "deadline": "2027-01-19",
+    "eligibility": {
+      "min_turnover": 10000000,
+      "min_years": 3,
+      "certifications": []
+    },
+    "description": "Mechanical desilting of 30 km of canals and disposal of silt.",
+    "contact_email": "tenders-25@example.com",
+    "contact_phone": "+91 90000 00025"
+  },
+  {
+    "id": "TR-2026-026",
+    "title": "Uniforms for transport staff",
+    "issuing_body": "Vindhya State Transport Undertaking (fictional)",
+    "category": "Textiles",
+    "location": "Telangana",
+    "city": "Vindhyagarh",
+    "estimated_value": 2200000,
+    "emd": 44000,
+    "published": "2026-12-25",
+    "deadline": "2027-01-21",
+    "eligibility": {
+      "min_turnover": 3000000,
+      "min_years": 2,
+      "certifications": []
+    },
+    "description": "Stitched cotton uniforms and shoes for 1,800 staff.",
+    "contact_email": "tenders-26@example.com",
+    "contact_phone": "+91 90000 00026"
+  },
+  {
+    "id": "TR-2026-027",
+    "title": "Ambulance hiring on monthly rental",
+    "issuing_body": "Kondapalli District Hospital Society (fictional)",
+    "category": "Transport",
+    "location": "Andhra Pradesh",
+    "city": "Kondapalli",
+    "estimated_value": 4000000,
+    "emd": 80000,
+    "published": "2026-12-24",
+    "deadline": "2027-01-17",
+    "eligibility": {
+      "min_turnover": 5000000,
+      "min_years": 3,
+      "certifications": []
+    },
+    "description": "Hiring of 6 ambulances with drivers for 12 months.",
+    "contact_email": "tenders-27@example.com",
+    "contact_phone": "+91 90000 00027"
+  },
+  {
+    "id": "TR-2026-028",
+    "title": "Fibre optic and LAN for new court complex",
+    "issuing_body": "Krishnapuram Municipal Council (fictional)",
+    "category": "IT Networking",
+    "location": "Telangana",
+    "city": "Krishnapuram",
+    "estimated_value": 5000000,
+    "emd": 100000,
+    "published": "2026-12-28",
+    "deadline": "2027-01-27",
+    "eligibility": {
+      "min_turnover": 10000000,
+      "min_years": 3,
+      "certifications": [
+        "ISO 9001"
+      ]
+    },
+    "description": "Fibre optic backbone, structured cabling, wifi and UPS for a new court complex.",
+    "contact_email": "tenders-28@example.com",
+    "contact_phone": "+91 90000 00028"
+  },
+  {
+    "id": "TR-2026-029",
+    "title": "Street lighting maintenance contract, value undisclosed",
+    "issuing_body": "Tungabhadra Power Distribution Co. (fictional)",
+    "category": "Electrical",
+    "location": "Andhra Pradesh",
+    "city": "Hosapuram",
+    "estimated_value": null,
+    "emd": null,
+    "published": "2026-12-28",
+    "deadline": "2027-01-26",
+    "eligibility": {
+      "min_turnover": 5000000,
+      "min_years": 3,
+      "certifications": [
+        "Electrical Contractor Licence Class A"
+      ]
+    },
+    "description": "Three-year maintenance of LED street lighting, electrical installation repairs and earthing.",
+    "contact_email": "tenders-29@example.com",
+    "contact_phone": "+91 90000 00029"
+  },
+  {
+    "id": "TR-2026-030",
+    "title": "Server room CCTV and access control",
+    "issuing_body": "Coastal Ports Trust of Ravipatnam (fictional)",
+    "category": "IT & Security",
+    "location": "Tamil Nadu",
+    "city": "Ravipatnam",
+    "estimated_value": 2500000,
+    "emd": 50000,
+    "published": "2026-12-28",
+    "deadline": "2027-01-23",
+    "eligibility": {
+      "min_turnover": 5000000,
+      "min_years": 2,
+      "certifications": []
+    },
+    "description": "CCTV, access control and server room fire alarm.",
+    "contact_email": "tenders-30@example.com",
+    "contact_phone": "+91 90000 00030"
+  }
+]
