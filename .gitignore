@@ -11,3 +11,9 @@ state/
 *.sqlite3
 # secrets
 .env
+node_modules/
+output/
+*.pyc
+test-results/
+playwright-report/
+.wrangler/
