@@ -9,12 +9,39 @@ cd tenderradar
 .venv\Scripts\python -m pytest tests\test_scoring.py -k deadline
 ```
 
+Linux / macOS:
+
+```bash
+cd tenderradar
+.venv/bin/python -m pytest
+# or, without installing (PyYAML and pytest present):
+PYTHONPATH=src python3 -m pytest -q -p no:cacheprovider
+```
+
 The tests are deterministic. Every scoring test pins "today" to 2026-12-27, and state uses
 `tmp_path`. An autouse fixture in `tests/conftest.py` replaces `socket.socket` and
 `socket.create_connection` with a function that fails the test, so **no test can make a
 network call**. Nothing sends email: the SMTP stub always raises.
 
-## Latest run (2026-12-27)
+## Latest run (2026-12-29)
+
+Platform: Linux, Python 3.13, pytest (preinstalled). Command:
+`PYTHONPATH=src python3 -m pytest -q -p no:cacheprovider`
+
+```
+85 passed
+```
+
+**85 passed, 0 failed, 0 skipped.** The 82 tests below plus `test_hosting.py` (3): the
+Dockerfile's default command, the daily workflow's digest command and its state cache paths,
+and the CI workflow's commands all parse with / match the CLI. The daily workflow is checked
+to be off unless `TENDERRADAR_SCHEDULE_ENABLED` is `1`.
+
+The sample digests were regenerated on Linux (`digest --date 2026-12-27`, then `--date
+2026-12-28` on the same state): the HTML, Markdown and text files are byte-identical to
+`examples/`. Not run here: `docker build` and the workflows (no Docker, workflows run on GitHub).
+
+## Earlier run (2026-12-27)
 
 Platform: Windows 11, Python 3.14.4, pytest 9.2.0
 

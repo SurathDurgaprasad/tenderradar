@@ -42,12 +42,22 @@ data.** The issuing bodies are fictional, emails use `example.com`, and phone nu
   already reported on an earlier date are deduplicated through a local SQLite store.
   Re-running the same date gives the same result.
 
-## Setup (Windows 11, Python 3.14)
+## Setup (Python 3.11+)
+
+Windows 11 (PowerShell):
 
 ```powershell
 cd tenderradar
 py -3.14 -m venv .venv
 .venv\Scripts\python -m pip install -e ".[dev]"
+```
+
+Linux / macOS:
+
+```bash
+cd tenderradar
+python3 -m venv .venv
+.venv/bin/python -m pip install -e ".[dev]"
 ```
 
 The only runtime dependency is PyYAML. pytest is for tests. TF-IDF is implemented in pure
@@ -72,6 +82,10 @@ Python, so scikit-learn is not needed.
 .venv\Scripts\tenderradar digest --date 2026-12-27 --data data\tenders.csv
 ```
 
+On Linux/macOS use `.venv/bin/tenderradar` and forward slashes, for example
+`.venv/bin/tenderradar digest --date 2026-12-27 --data data/tenders.csv`. Without installing,
+`PYTHONPATH=src python3 -m tenderradar ...` also works when PyYAML is present.
+
 Every command accepts `--profile`, `--config`, `--data`, `--state` and `--date`. `digest` also
 accepts `--out` and `--no-record`. `python -m tenderradar ...` works too.
 
@@ -80,8 +94,25 @@ Sample output is in [`examples/`](examples/):
 - `day2-2026-12-28/` is the next day's run on the same state. It shows only the three tenders
   published that day, and 17 are reported as already seen.
 
-To regenerate the sample data, run `.venv\Scripts\python tools\make_sample_data.py`. It
-rewrites both the JSON and the CSV.
+To regenerate the sample data, run `.venv\Scripts\python tools\make_sample_data.py`
+(Linux/macOS: `.venv/bin/python tools/make_sample_data.py`). It rewrites both the JSON and the CSV.
+
+## Running it every day
+
+| Path | What it does |
+|---|---|
+| `Dockerfile` | Runs `tenderradar digest` once and exits; mount `state/` (dedup store) and `out/` (digest files) as volumes |
+| `.github/workflows/daily-digest.yml` | 07:00 IST every day: tests, then the digest as a run artifact. **Off** until the repository variable `TENDERRADAR_SCHEDULE_ENABLED` is `1`; can also be started by hand with a date |
+| `.github/workflows/ci.yml` | Runs the tests on Ubuntu and Windows, Python 3.11 and 3.13 |
+
+```bash
+docker build -t tenderradar .
+docker run --rm -v "$PWD/state:/app/state" -v "$PWD/out:/app/out" tenderradar digest --date 2026-12-27
+```
+
+The data is still the invented sample file, so a daily run today only shows how the pieces fit.
+[HOSTING.md](HOSTING.md) lists what a sellable service still needs (a real tender source,
+sending email, one profile per client, payments).
 
 ## Environment variables
 
