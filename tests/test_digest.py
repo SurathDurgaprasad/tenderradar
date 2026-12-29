@@ -103,3 +103,22 @@ def test_write_digest_creates_files_including_unsent_email(tenders, profile, con
     assert "Subject: tenderradar digest 2026-12-27" in eml
     assert "To: bids@example.com" in eml
     assert "X-Tenderradar-Not-Sent: true" in eml
+
+
+def test_every_format_says_the_official_document_is_authoritative(tenders, profile, config, tmp_path):
+    with SeenStore(tmp_path / "s.db") as s:
+        d = build_digest(tenders, profile, config, D2, s)
+    for out in (render_html(d), render_markdown(d), render_text(d)):
+        assert "official tender document" in out and "authoritative" in out
+
+
+def test_html_deadline_strip_links_each_match_in_the_window(tenders, profile, config, tmp_path):
+    with SeenStore(tmp_path / "s.db") as s:
+        d = build_digest(tenders, profile, config, D2, s)
+    html = render_html(d)
+    strip = html[html.index('class="marks"'):html.index('class="axis"')]
+    for r in d.matches:
+        if r.days_left <= 30:
+            assert f'href="#{r.tender.id}"' in strip
+    assert re.search(r'class="mk soon" href="#URGENT-1"', strip)
+    assert not re.search(r'class="mk soon" href="#GOOD-1"', strip)
