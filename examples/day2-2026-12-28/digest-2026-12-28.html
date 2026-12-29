@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tenderradar digest 2026-12-28</title>
+<style>
+:root{--paper:#EEF1F4;--sheet:#FFFFFF;--ink:#1B2A3A;--muted:#5A6878;--rule:#D3DAE2;
+--urgent:#F2B705;--fail:#B3261E;
+--c-relevance:#2F5DA8;--c-location:#3B8B5A;--c-value:#B08A12;--c-eligibility:#7A4FA0;--c-deadline:#C2581C;--c-emd:#5C6B7A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:40px 24px 64px}
+.num,h1,h2,.score,.days{font-family:Bahnschrift,"DIN Alternate","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}
+header{padding-bottom:24px;border-bottom:3px solid var(--ink);margin-bottom:32px}
+h1{font-size:44px;line-height:1.05;font-weight:600;margin:0 0 4px;letter-spacing:-.5px;font-stretch:condensed}
+.for{color:var(--muted);margin:0 0 16px}
+.summary{font-size:22px;margin:0}
+h2{font-size:24px;font-weight:600;margin:40px 0 4px}
+.hint{color:var(--muted);margin:0 0 16px;font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);margin:0 0 16px;padding:0;list-style:none}
+.legend li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--sw);vertical-align:-1px}
+.tender{display:grid;grid-template-columns:72px 1fr 64px;gap:0 20px;background:var(--sheet);padding:20px 20px 16px;margin:0 0 12px;border-left:6px solid transparent;border-radius:3px}
+.tender.urgent{border-left-color:var(--urgent)}
+.tender>*{min-width:0}
+.title,.meta{overflow-wrap:anywhere}
+.ref{white-space:nowrap}
+.days{text-align:center;line-height:1}
+.days b{display:block;font-size:40px;font-weight:600}
+.days span{font-size:12px;color:var(--muted)}
+.tender.urgent .days b{color:#8A6500}
+.title{font-size:18px;font-weight:600;margin:0 0 4px;line-height:1.3}
+.meta{margin:0;color:var(--muted);font-size:14px}
+.meta strong{color:var(--ink);font-weight:600}
+.flag{display:inline-block;background:var(--urgent);color:var(--ink);font-size:12px;font-weight:700;padding:1px 8px;border-radius:2px;margin-left:6px;vertical-align:2px}
+.score{text-align:right;font-size:36px;font-weight:600;line-height:1}
+.score small{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.bar{grid-column:2/4;display:flex;height:10px;margin:14px 0 0;background:var(--paper);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%}
+details{grid-column:2/4;margin-top:8px;font-size:14px}
+summary{cursor:pointer;color:var(--c-relevance);font-weight:600}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--urgent);outline-offset:2px}
+.why{width:100%;border-collapse:collapse;margin-top:8px}
+.why td{padding:5px 8px 5px 0;border-top:1px solid var(--rule);vertical-align:top}
+.why td.pts{white-space:nowrap;text-align:right;font-family:Bahnschrift,sans-serif;font-variant-numeric:tabular-nums}
+.why td.name{white-space:nowrap}
+.why td.name::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;background:var(--sw)}
+.misses{list-style:none;margin:0;padding:0}
+.misses li{background:var(--sheet);padding:14px 20px;margin-bottom:8px;border-radius:3px;display:grid;grid-template-columns:1fr auto;gap:2px 16px}
+.misses li.urgent{box-shadow:inset 6px 0 0 var(--urgent)}
+.misses .title{font-size:16px}
+.misses .potential{font-family:Bahnschrift,sans-serif;color:var(--muted);text-align:right;font-size:14px}
+.misses .reason{grid-column:1/3;margin:2px 0 0;font-size:14px}
+.misses .reason b{color:var(--fail)}
+.empty{background:var(--sheet);padding:20px;border-radius:3px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:var(--muted);font-size:13px}
+@media (max-width:560px){h1{font-size:34px}.tender{grid-template-columns:52px 1fr;padding:16px}
+.score{grid-column:2;text-align:left;font-size:28px;margin-top:8px}.score small{display:inline;margin-left:6px}
+.bar,details{grid-column:1/3}.days b{font-size:30px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Monday 28 December 2026</h1>
+  <p class="for">Tender digest for Brightline Systems &amp; Electricals Pvt Ltd (fictional), 2026-12-28</p>
+  <p class="summary">3 new matches.</p>
+</header>
+<main>
+<section aria-labelledby="m">
+  <h2 id="m">New matches</h2>
+  <p class="hint">Scored 70 or more. Amber edge means it closes within a week.</p>
+  <ul class="legend" aria-label="Score colours"><li style="--sw:var(--c-relevance)">Relevance</li><li style="--sw:var(--c-location)">Location</li><li style="--sw:var(--c-value)">Value</li><li style="--sw:var(--c-eligibility)">Eligibility</li><li style="--sw:var(--c-deadline)">Deadline</li><li style="--sw:var(--c-emd)">EMD</li></ul>
+  
+<article class="tender" id="TR-2026-028">
+  <div class="days"><b>30</b><span>days left</span></div>
+  <div>
+    <p class="title">Fibre optic and LAN for new court complex</p>
+    <p class="meta">Krishnapuram Municipal Council (fictional), Krishnapuram, Telangana</p>
+    <p class="meta">Value <strong>₹50.00 L</strong>, EMD <strong>₹1.00 L</strong>, due <strong>27 Jan 2027</strong>, <span class="ref">ref TR-2026-028</span></p>
+  </div>
+  <div class="score">98<small>of 100</small></div>
+  <div class="bar" role="img" aria-label="Score breakdown: Relevance 33, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style="width:32.72%;background:var(--c-relevance)" title="Relevance 32.7"></i><i style="width:15.00%;background:var(--c-location)" title="Location 15.0"></i><i style="width:15.00%;background:var(--c-value)" title="Value 15.0"></i><i style="width:15.00%;background:var(--c-eligibility)" title="Eligibility 15.0"></i><i style="width:10.00%;background:var(--c-deadline)" title="Deadline 10.0"></i><i style="width:10.00%;background:var(--c-emd)" title="EMD 10.0"></i></div>
+  <details><summary>Why this score</summary>
+    <table class="why"><tr><td class="name" style="--sw:var(--c-relevance)">Relevance</td><td class="pts">32.7 of 35</td><td>Matches 6 capability keyword(s): structured cabling, networking, lan, wifi, fibre optic, ups (TF-IDF similarity 0.27)</td></tr><tr><td class="name" style="--sw:var(--c-location)">Location</td><td class="pts">15.0 of 15</td><td>Telangana is a served state</td></tr><tr><td class="name" style="--sw:var(--c-value)">Value</td><td class="pts">15.0 of 15</td><td>Value ₹50.00 L is within target band ₹5.00 L-₹2.00 Cr</td></tr><tr><td class="name" style="--sw:var(--c-eligibility)">Eligibility</td><td class="pts">15.0 of 15</td><td>Eligible: turnover ₹3.50 Cr &gt;= ₹1.00 Cr, 6 &gt;= 3 years, certifications: ISO 9001</td></tr><tr><td class="name" style="--sw:var(--c-deadline)">Deadline</td><td class="pts">10.0 of 10</td><td>30 days left (&gt;= 7 needed)</td></tr><tr><td class="name" style="--sw:var(--c-emd)">EMD</td><td class="pts">10.0 of 10</td><td>EMD ₹1.00 L within budget ₹3.00 L</td></tr></table>
+    <p class="meta">Contact tenders-28@example.com, +91 90000 00028</p>
+  </details>
+</article>
+<article class="tender" id="TR-2026-029">
+  <div class="days"><b>29</b><span>days left</span></div>
+  <div>
+    <p class="title">Street lighting maintenance contract, value undisclosed</p>
+    <p class="meta">Tungabhadra Power Distribution Co. (fictional), Hosapuram, Andhra Pradesh</p>
+    <p class="meta">Value <strong>not disclosed</strong>, EMD <strong>not disclosed</strong>, due <strong>26 Jan 2027</strong>, <span class="ref">ref TR-2026-029</span></p>
+  </div>
+  <div class="score">92<small>of 100</small></div>
+  <div class="bar" role="img" aria-label="Score breakdown: Relevance 35, Location 15, Value 8, Eligibility 15, Deadline 10, EMD 10"><i style="width:35.00%;background:var(--c-relevance)" title="Relevance 35.0"></i><i style="width:15.00%;background:var(--c-location)" title="Location 15.0"></i><i style="width:7.50%;background:var(--c-value)" title="Value 7.5"></i><i style="width:15.00%;background:var(--c-eligibility)" title="Eligibility 15.0"></i><i style="width:10.00%;background:var(--c-deadline)" title="Deadline 10.0"></i><i style="width:10.00%;background:var(--c-emd)" title="EMD 10.0"></i></div>
+  <details><summary>Why this score</summary>
+    <table class="why"><tr><td class="name" style="--sw:var(--c-relevance)">Relevance</td><td class="pts">35.0 of 35</td><td>Matches 3 capability keyword(s): electrical installation, street lighting, earthing (TF-IDF similarity 0.36)</td></tr><tr><td class="name" style="--sw:var(--c-location)">Location</td><td class="pts">15.0 of 15</td><td>Andhra Pradesh is a served state</td></tr><tr><td class="name" style="--sw:var(--c-value)">Value</td><td class="pts">7.5 of 15</td><td>Estimated value not disclosed (neutral)</td></tr><tr><td class="name" style="--sw:var(--c-eligibility)">Eligibility</td><td class="pts">15.0 of 15</td><td>Eligible: turnover ₹3.50 Cr &gt;= ₹50.00 L, 6 &gt;= 3 years, certifications: Electrical Contractor Licence Class A</td></tr><tr><td class="name" style="--sw:var(--c-deadline)">Deadline</td><td class="pts">10.0 of 10</td><td>29 days left (&gt;= 7 needed)</td></tr><tr><td class="name" style="--sw:var(--c-emd)">EMD</td><td class="pts">10.0 of 10</td><td>No EMD required (or exempt)</td></tr></table>
+    <p class="meta">Contact tenders-29@example.com, +91 90000 00029</p>
+  </details>
+</article>
+<article class="tender" id="TR-2026-030">
+  <div class="days"><b>26</b><span>days left</span></div>
+  <div>
+    <p class="title">Server room CCTV and access control</p>
+    <p class="meta">Coastal Ports Trust of Ravipatnam (fictional), Ravipatnam, Tamil Nadu</p>
+    <p class="meta">Value <strong>₹25.00 L</strong>, EMD <strong>₹50,000</strong>, due <strong>23 Jan 2027</strong>, <span class="ref">ref TR-2026-030</span></p>
+  </div>
+  <div class="score">92<small>of 100</small></div>
+  <div class="bar" role="img" aria-label="Score breakdown: Relevance 35, Location 8, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style="width:35.00%;background:var(--c-relevance)" title="Relevance 35.0"></i><i style="width:7.50%;background:var(--c-location)" title="Location 7.5"></i><i style="width:15.00%;background:var(--c-value)" title="Value 15.0"></i><i style="width:15.00%;background:var(--c-eligibility)" title="Eligibility 15.0"></i><i style="width:10.00%;background:var(--c-deadline)" title="Deadline 10.0"></i><i style="width:10.00%;background:var(--c-emd)" title="EMD 10.0"></i></div>
+  <details><summary>Why this score</summary>
+    <table class="why"><tr><td class="name" style="--sw:var(--c-relevance)">Relevance</td><td class="pts">35.0 of 35</td><td>Matches 4 capability keyword(s): cctv, access control, fire alarm, server (TF-IDF similarity 0.39)</td></tr><tr><td class="name" style="--sw:var(--c-location)">Location</td><td class="pts">7.5 of 15</td><td>Tamil Nadu is a nearby (not primary) state</td></tr><tr><td class="name" style="--sw:var(--c-value)">Value</td><td class="pts">15.0 of 15</td><td>Value ₹25.00 L is within target band ₹5.00 L-₹2.00 Cr</td></tr><tr><td class="name" style="--sw:var(--c-eligibility)">Eligibility</td><td class="pts">15.0 of 15</td><td>Eligible: turnover ₹3.50 Cr &gt;= ₹50.00 L, 6 &gt;= 2 years, certifications: none required</td></tr><tr><td class="name" style="--sw:var(--c-deadline)">Deadline</td><td class="pts">10.0 of 10</td><td>26 days left (&gt;= 7 needed)</td></tr><tr><td class="name" style="--sw:var(--c-emd)">EMD</td><td class="pts">10.0 of 10</td><td>EMD ₹50,000 within budget ₹3.00 L</td></tr></table>
+    <p class="meta">Contact tenders-30@example.com, +91 90000 00030</p>
+  </details>
+</article>
+</section>
+<section aria-labelledby="n">
+  <h2 id="n">Near misses</h2>
+  <p class="hint">Relevant tenders that failed a rule or scored between 40 and 69.</p>
+  <p class="empty">No near misses today.</p>
+</section>
+</main>
+<footer>
+  <p>30 tenders published by 2026-12-28 were checked: 3 new matches, 0 near misses, 17 already reported earlier, 3 expired, 2 excluded by keyword, 5 below 40.</p>
+  <p>Generated locally by tenderradar from sample data. This digest was written to a file and not emailed.</p>
+</footer>
+</div>
+</body>
+</html>

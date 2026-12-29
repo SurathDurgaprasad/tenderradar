@@ -1,0 +1,62 @@
+name: Daily tender digest
+
+# Off until you turn it on: the scheduled run only does anything when the repository variable
+# TENDERRADAR_SCHEDULE_ENABLED is 1 (Settings > Secrets and variables > Actions > Variables).
+# Scheduled runs only start from the repository's default branch.
+# It reads the tender file in the repository (sample data today) and writes the digest as a run
+# artifact. Nothing is emailed: the emailer is disabled by design.
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 01:30 UTC = 07:00 IST every day; GitHub may start it some minutes late
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Run date YYYY-MM-DD (default: today in IST)"
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    if: github.event_name == 'workflow_dispatch' || vars.TENDERRADAR_SCHEDULE_ENABLED == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest -q
+      # The dedup store (state/seen.sqlite3) is carried from run to run in the Actions cache.
+      # GitHub evicts caches unused for 7 days; after a gap that long, open tenders are reported once more.
+      - name: Restore dedup state
+        uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: tenderradar-state-${{ github.run_id }}
+          restore-keys: tenderradar-state-
+      - name: Write the digest
+        env:
+          TENDERRADAR_DIGEST_TO: ${{ vars.TENDERRADAR_DIGEST_TO }}
+          TENDERRADAR_DIGEST_FROM: ${{ vars.TENDERRADAR_DIGEST_FROM }}
+        run: |
+          RUN_DATE="${{ inputs.date }}"
+          if [ -z "$RUN_DATE" ]; then RUN_DATE="$(TZ=Asia/Kolkata date +%F)"; fi
+          tenderradar digest --date "$RUN_DATE" --out out
+      - name: Save dedup state
+        if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: state
+          key: tenderradar-state-${{ github.run_id }}
+      - name: Keep the digest for 30 days
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-${{ github.run_id }}
+          path: out/
+          retention-days: 30

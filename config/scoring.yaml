@@ -1,0 +1,25 @@
+# Scoring weights (relative; normalised to 100) and thresholds.
+weights:
+  relevance: 35
+  location: 15
+  value: 15
+  eligibility: 15
+  deadline: 10
+  emd: 10
+
+match_threshold: 70        # score >= this is a match
+near_miss_floor: 40        # score in [floor, threshold) or relevant hard fails are near misses
+
+relevance_saturation: 3    # this many capability keyword hits earns full keyword credit
+keyword_share: 0.7         # relevance = 0.7 * keyword coverage + 0.3 * TF-IDF similarity
+tfidf_full_at: 0.35        # cosine similarity that earns full TF-IDF credit
+min_relevance: 0.2         # below this the score is clamped under the near-miss floor
+
+nearby_fraction: 0.5       # location credit for nearby states
+pan_india_fraction: 0.75   # location credit for Pan-India tenders
+
+min_days_to_prepare: 7     # fewer days left than this is penalised linearly; expired is excluded
+urgent_days: 7             # highlighted in the digest
+
+emd_over_budget_hard_fail: true
+value_above_max_hard_fail: false
