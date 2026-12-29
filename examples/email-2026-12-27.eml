@@ -5,9 +5,9 @@ Date: Sun, 27 Dec 2026 07:00:00 +0000
 X-Tenderradar-Not-Sent: true
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============9212844386244516490=="
+ boundary="===============0797967965859395393=="
 
---===============9212844386244516490==
+--===============0797967965859395393==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -157,11 +157,13 @@ utside the served regions
     Why not: Scored 60, below the match threshold. Weakest area: Punjab is ou=
 tside the served regions
 
+The official tender document on the issuing portal is always authoritative. C=
+heck eligibility, dates, values and required documents there before you bid.
 27 tenders published by 2026-12-27 were checked: 8 new matches, 9 near misses=
 , 0 already reported earlier, 3 expired, 2 excluded by keyword, 5 below 40.
 Generated locally by tenderradar. Not emailed.
 
---===============9212844386244516490==
+--===============0797967965859395393==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -171,99 +173,259 @@ MIME-Version: 1.0
 <head>
 <meta charset=3D"utf-8">
 <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<meta name=3D"color-scheme" content=3D"light dark">
 <title>tenderradar digest 2026-12-27</title>
-<style>
-:root{--paper:#EEF1F4;--sheet:#FFFFFF;--ink:#1B2A3A;--muted:#5A6878;--rule:#D=
-3DAE2;
---urgent:#F2B705;--fail:#B3261E;
---c-relevance:#2F5DA8;--c-location:#3B8B5A;--c-value:#B08A12;--c-eligibility:=
-#7A4FA0;--c-deadline:#C2581C;--c-emd:#5C6B7A}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Segoe =
-UI",system-ui,-apple-system,sans-serif}
-.wrap{max-width:780px;margin:0 auto;padding:40px 24px 64px}
-.num,h1,h2,.score,.days{font-family:Bahnschrift,"DIN Alternate","Arial Narrow=
-",sans-serif;font-variant-numeric:tabular-nums}
-header{padding-bottom:24px;border-bottom:3px solid var(--ink);margin-bottom:3=
-2px}
-h1{font-size:44px;line-height:1.05;font-weight:600;margin:0 0 4px;letter-spac=
-ing:-.5px;font-stretch:condensed}
-.for{color:var(--muted);margin:0 0 16px}
-.summary{font-size:22px;margin:0}
-h2{font-size:24px;font-weight:600;margin:40px 0 4px}
-.hint{color:var(--muted);margin:0 0 16px;font-size:15px}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--m=
+<style>:root{color-scheme:light dark;--paper:#EDF2EA;--sheet:#F9FBF6;--ink:#1=
+4231D;--muted:#4A5D54;--rule:#C6D4C8;
+--blue:#1E3D8C;--red:#B0241C;--green:#1B6845;--tint:#E1EADF;--redtint:#F7E4DF;
+--c-relevance:#2F5DA8;--c-location:#2E8A57;--c-value:#A07D10;--c-eligibility:=
+#7A4FA0;--c-deadline:#C2581C;--c-emd:#5C6B7A;
+--ledger:#0F2A22;--ledger2:#163A2F;--l-ink:#EAF2EC;--l-mut:#A9C4B6;--l-rule:#=
+2F5547;--l-red:#FF8070;--sage:#9FD2B8;
+--slab:"Zilla Slab",Rockwell,"Roboto Slab","Bookman Old Style",Georgia,serif;
+--sans:"Public Sans","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Aria=
+l,sans-serif}
+:root[data-theme=3Dlight]{color-scheme:light}
+:root[data-theme=3Ddark]{color-scheme:dark;--paper:#0D1C17;--sheet:#13271F;--=
+ink:#E3EDE6;--muted:#A2B8AC;--rule:#2B443A;
+--blue:#A9BDFF;--red:#FF9283;--green:#82D6A8;--tint:#183128;--redtint:#2C1714;
+--c-relevance:#7FA2E8;--c-location:#5FC08A;--c-value:#D9B44A;--c-eligibility:=
+#B48AD8;--c-deadline:#EE8A55;--c-emd:#8D9CAB}
+@media (prefers-color-scheme:dark){:root:not([data-theme=3Dlight]){--paper:#0=
+D1C17;--sheet:#13271F;--ink:#E3EDE6;--muted:#A2B8AC;--rule:#2B443A;
+--blue:#A9BDFF;--red:#FF9283;--green:#82D6A8;--tint:#183128;--redtint:#2C1714;
+--c-relevance:#7FA2E8;--c-location:#5FC08A;--c-value:#D9B44A;--c-eligibility:=
+#B48AD8;--c-deadline:#EE8A55;--c-emd:#8D9CAB}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sa=
+ns)}
+h1,h2,h3{font-family:var(--slab);font-weight:600;line-height:1.12;margin:0}
+p{margin:0}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius=
+:3px}
+.mast :focus-visible{outline-color:var(--sage)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)=
+;white-space:nowrap}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px}
+.num,.score,.days,.left,.seal b{font-family:var(--slab);font-variant-numeric:=
+tabular-nums lining-nums}
+
+/* masthead: fixed ledger green in both themes */
+.mast{position:relative;overflow:hidden;background:var(--ledger);background:r=
+adial-gradient(ellipse 70% 90% at 85% 10%,var(--ledger2),var(--ledger) 70%);c=
+olor:var(--l-ink);padding:22px 0 26px}
+.mast .rings{position:absolute;right:-90px;top:-110px;width:360px;height:360p=
+x;opacity:.55;pointer-events:none}
+.mast .wrap{position:relative}
+.brand{display:flex;align-items:center;gap:10px;font:700 21px var(--slab);col=
+or:var(--l-ink)}
+.brand svg{flex:none}
+h1{font-size:46px;letter-spacing:-.01em;line-height:1.04;margin:26px 0 6px}
+.for{color:var(--l-mut);margin:0 0 14px}
+.summary{font:600 22px/1.3 var(--slab);max-width:32em}
+.strip{margin-top:24px;border-top:1px solid var(--l-rule);padding-top:14px}
+.strip h2{font-size:19px}
+.strip>p{font-size:14px;color:var(--l-mut);margin-top:2px}
+.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:10px;pad=
+ding-bottom:4px}
+.track{position:relative;min-width:620px;padding:0 40px}
+.track .area{position:relative}
+.zone{position:absolute;top:0;bottom:30px;left:0;background:rgba(255,128,112,=
+.12);border-bottom:3px solid var(--l-red);border-radius:4px 4px 0 0}
+.zone b{position:absolute;left:8px;bottom:6px;font-size:13px;font-weight:600;=
+color:var(--l-red);white-space:nowrap}
+.marks{list-style:none;margin:0;padding:0}
+.mk{position:absolute;transform:translateX(-50%);display:inline-flex;align-it=
+ems:center;justify-content:center;min-height:40px;min-width:60px;padding:0 10=
+px;border-radius:20px;background:var(--l-ink);color:var(--ledger);font-size:1=
+4px;font-weight:600;text-decoration:none;white-space:nowrap}
+.mk:hover{background:#fff}
+.mk.soon{background:var(--l-red);color:#2A0A06}
+.axis{position:absolute;left:0;right:0;bottom:0;height:30px;border-top:1px so=
+lid var(--l-rule)}
+.axis span{position:absolute;top:5px;transform:translateX(-50%);font-size:13p=
+x;color:var(--l-mut);white-space:nowrap}
+.axis span.now{color:var(--l-ink);font-weight:600}
+.strip .later{font-size:14px;color:var(--l-mut);margin-top:6px}
+
+/* notes under the masthead */
+.notes{display:grid;gap:8px;margin:24px 0 0}
+.note{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height=
+:1.45;padding:10px 12px;border-radius:6px;background:var(--tint)}
+.note svg{flex:none;margin-top:2px}
+.note.sample{color:var(--red);background:var(--redtint)}
+
+/* sections */
+h2.sec{font-size:30px;margin:40px 0 4px}
+.hint{color:var(--muted);margin:0 0 14px;font-size:15px;max-width:42em}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--m=
 uted);margin:0 0 16px;padding:0;list-style:none}
-.legend li::before{content:"";display:inline-block;width:10px;height:10px;bor=
-der-radius:2px;margin-right:6px;background:var(--sw);vertical-align:-1px}
-.tender{display:grid;grid-template-columns:72px 1fr 64px;gap:0 20px;backgroun=
-d:var(--sheet);padding:20px 20px 16px;margin:0 0 12px;border-left:6px solid t=
-ransparent;border-radius:3px}
-.tender.urgent{border-left-color:var(--urgent)}
-.tender>*{min-width:0}
-.title,.meta{overflow-wrap:anywhere}
+.legend li::before{content:"";display:inline-block;width:11px;height:11px;bor=
+der-radius:3px;margin-right:7px;background:var(--sw);vertical-align:-1px}
+
+/* a match is a bid slip */
+.tender{display:grid;grid-template-columns:78px minmax(0,1fr);gap:0 20px;back=
+ground:var(--sheet);border:1px solid var(--rule);border-left:6px solid var(--=
+blue);border-radius:8px;padding:20px 22px;margin:0 0 16px}
+.tender.urgent{border-left-color:var(--red)}
+.tender:target{box-shadow:0 0 0 3px var(--blue)}
+.seal{width:78px;height:78px;border-radius:50%;border:2px solid currentColor;=
+display:flex;flex-direction:column;align-items:center;justify-content:center;=
+text-align:center;color:var(--blue)}
+.seal b{font-size:28px;font-weight:700;line-height:1}
+.seal small{font-size:12.5px;font-weight:600;margin-top:2px}
+.title{font-size:20px;line-height:1.25;overflow-wrap:anywhere}
+.org{color:var(--muted);font-size:15px;margin-top:4px;overflow-wrap:anywhere}
+.when{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin-top:=
+14px;padding:10px 0;border-top:1px dashed var(--rule);border-bottom:1px dashe=
+d var(--rule)}
+.when div{font-size:15px;line-height:1.35}
+.when div span{display:block;font-size:13.5px;color:var(--muted)}
+.when .left{font-size:28px;font-weight:700;line-height:1}
+.when .left small{font:500 14px var(--sans);color:var(--muted)}
+.tender.urgent .left{color:var(--red)}
+.stamp{display:inline-block;border:3px double var(--red);color:var(--red);pad=
+ding:2px 10px;border-radius:5px;transform:rotate(-4deg);font:700 15px var(--s=
+lab);letter-spacing:.02em}
+.kv{display:flex;flex-wrap:wrap;gap:10px 28px;margin:14px 0 0}
+.kv div{font-size:15px}
+.kv dt{font-size:13.5px;color:var(--muted)}
+.kv dd{margin:0;font-weight:500;overflow-wrap:anywhere}
 .ref{white-space:nowrap}
-.days{text-align:center;line-height:1}
-.days b{display:block;font-size:40px;font-weight:600}
-.days span{font-size:12px;color:var(--muted)}
-.tender.urgent .days b{color:#8A6500}
-.title{font-size:18px;font-weight:600;margin:0 0 4px;line-height:1.3}
-.meta{margin:0;color:var(--muted);font-size:14px}
-.meta strong{color:var(--ink);font-weight:600}
-.flag{display:inline-block;background:var(--urgent);color:var(--ink);font-siz=
-e:12px;font-weight:700;padding:1px 8px;border-radius:2px;margin-left:6px;vert=
-ical-align:2px}
-.score{text-align:right;font-size:36px;font-weight:600;line-height:1}
-.score small{display:block;font-size:12px;color:var(--muted);font-weight:400}
-.bar{grid-column:2/4;display:flex;height:10px;margin:14px 0 0;background:var(=
---paper);border-radius:2px;overflow:hidden}
+.bar{display:flex;height:10px;margin:16px 0 0;background:var(--tint);border-r=
+adius:5px;overflow:hidden}
 .bar i{display:block;height:100%}
-details{grid-column:2/4;margin-top:8px;font-size:14px}
-summary{cursor:pointer;color:var(--c-relevance);font-weight:600}
-summary:focus-visible,a:focus-visible{outline:3px solid var(--urgent);outline=
--offset:2px}
-.why{width:100%;border-collapse:collapse;margin-top:8px}
-.why td{padding:5px 8px 5px 0;border-top:1px solid var(--rule);vertical-align=
-:top}
-.why td.pts{white-space:nowrap;text-align:right;font-family:Bahnschrift,sans-=
-serif;font-variant-numeric:tabular-nums}
+details{margin-top:8px;font-size:15px}
+summary{cursor:pointer;color:var(--blue);font-weight:600;min-height:44px;disp=
+lay:flex;align-items:center}
+.why{width:100%;border-collapse:collapse;margin-top:2px}
+.why td{padding:6px 10px 6px 0;border-top:1px solid var(--rule);vertical-alig=
+n:top}
+.why td.pts{white-space:nowrap;text-align:right;font-family:var(--slab);font-=
+variant-numeric:tabular-nums}
 .why td.name{white-space:nowrap}
-.why td.name::before{content:"";display:inline-block;width:8px;height:8px;bor=
-der-radius:2px;margin-right:6px;background:var(--sw)}
-.misses{list-style:none;margin:0;padding:0}
-.misses li{background:var(--sheet);padding:14px 20px;margin-bottom:8px;border=
--radius:3px;display:grid;grid-template-columns:1fr auto;gap:2px 16px}
-.misses li.urgent{box-shadow:inset 6px 0 0 var(--urgent)}
-.misses .title{font-size:16px}
-.misses .potential{font-family:Bahnschrift,sans-serif;color:var(--muted);text=
--align:right;font-size:14px}
-.misses .reason{grid-column:1/3;margin:2px 0 0;font-size:14px}
-.misses .reason b{color:var(--fail)}
-.empty{background:var(--sheet);padding:20px;border-radius:3px}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);colo=
-r:var(--muted);font-size:13px}
-@media (max-width:560px){h1{font-size:34px}.tender{grid-template-columns:52px=
- 1fr;padding:16px}
-.score{grid-column:2;text-align:left;font-size:28px;margin-top:8px}.score sma=
-ll{display:inline;margin-left:6px}
-.bar,details{grid-column:1/3}.days b{font-size:30px}}
+.why td.name::before{content:"";display:inline-block;width:9px;height:9px;bor=
+der-radius:2px;margin-right:7px;background:var(--sw)}
+.contact{color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
+
+/* near misses: one sheet, ruled rows */
+.misses{list-style:none;margin:0;padding:0;background:var(--sheet);border:1px=
+ solid var(--rule);border-radius:8px;overflow:hidden}
+.misses li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px=
+;padding:14px 20px;border-top:1px solid var(--rule)}
+.misses li:first-child{border-top:0}
+.misses li.urgent{box-shadow:inset 6px 0 0 var(--red)}
+.misses .title{font-size:17px;font-family:var(--sans);font-weight:600;line-he=
+ight:1.35}
+.misses .potential{font-family:var(--slab);font-weight:600;color:var(--muted)=
+;text-align:right;font-size:15px}
+.misses .meta{grid-column:1/3;color:var(--muted);font-size:14px;overflow-wrap=
+:anywhere}
+.misses .reason{grid-column:1/3;margin-top:4px;font-size:15px}
+.misses .reason b{color:var(--red)}
+.empty{background:var(--sheet);border:1.5px dashed var(--rule);border-radius:=
+8px;padding:20px;color:var(--muted)}
+.empty code{color:var(--ink)}
+
+footer{margin-top:48px;padding:28px 0 56px;border-top:2px solid var(--ink);co=
+lor:var(--muted);font-size:14px}
+footer .auth{color:var(--ink);font:600 19px/1.35 var(--slab);max-width:40em;m=
+argin-bottom:12px}
+footer p+p{margin-top:8px}
+
+@media (max-width:600px){
+ .wrap{padding:0 16px}
+ h1{font-size:34px;margin-top:20px}.summary{font-size:19px}
+ h2.sec{font-size:26px}
+ .tender{grid-template-columns:minmax(0,1fr);padding:18px 16px}
+ .seal{width:auto;height:auto;border-radius:20px;flex-direction:row;gap:8px;a=
+lign-items:baseline;padding:4px 12px;justify-self:start;margin-bottom:10px}
+ .seal b{font-size:22px}
+ .misses li{grid-template-columns:minmax(0,1fr);padding:14px 16px}
+ .misses .potential{text-align:left}
+ .misses .meta,.misses .reason{grid-column:1}
+}
+@media print{.mast{background:none;color:#000}.mk{border:1px solid #000}.tend=
+er,.misses{break-inside:avoid}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:=
 none!important}}
 </style>
 </head>
 <body>
+<header class=3D"mast">
+<svg class=3D"rings" viewBox=3D"0 0 360 360" aria-hidden=3D"true" focusable=
+=3D"false"><g fill=3D"none" stroke=3D"#2F5547" stroke-width=3D"1.5"><circle c=
+x=3D"180" cy=3D"180" r=3D"170"/><circle cx=3D"180" cy=3D"180" r=3D"125" strok=
+e-dasharray=3D"4 6"/><circle cx=3D"180" cy=3D"180" r=3D"80"/><path d=3D"M180 =
+10V350M10 180H350"/></g><path d=3D"M180 180L180 10A170 170 0 0 1 327 95Z" fil=
+l=3D"#9FD2B8" opacity=3D".16"/><circle cx=3D"262" cy=3D"70" r=3D"6" fill=3D"#=
+FF8070"/><circle cx=3D"118" cy=3D"132" r=3D"5" fill=3D"#EAF2EC"/><circle cx=
+=3D"226" cy=3D"246" r=3D"5" fill=3D"#EAF2EC"/></svg>
 <div class=3D"wrap">
-<header>
+  <p class=3D"brand"><svg width=3D"28" height=3D"28" viewBox=3D"0 0 30 30" ar=
+ia-hidden=3D"true" focusable=3D"false"><circle cx=3D"15" cy=3D"15" r=3D"13" f=
+ill=3D"none" stroke=3D"#9FD2B8" stroke-width=3D"2"/><circle cx=3D"15" cy=3D"1=
+5" r=3D"7" fill=3D"none" stroke=3D"#9FD2B8" stroke-width=3D"1.5" opacity=3D".=
+6"/><path d=3D"M15 15 L15 2 A13 13 0 0 1 26.3 8.5 Z" fill=3D"#9FD2B8" opacity=
+=3D".45"/><circle cx=3D"21" cy=3D"9" r=3D"2.6" fill=3D"#FF8070"/></svg>tender=
+radar</p>
   <h1>Sunday 27 December 2026</h1>
   <p class=3D"for">Tender digest for Brightline Systems &amp; Electricals Pvt=
  Ltd (fictional), 2026-12-27</p>
   <p class=3D"summary">8 new matches, 2 closing within a week.</p>
+ =20
+  <section class=3D"strip" aria-labelledby=3D"sh">
+    <h2 id=3D"sh">Deadlines in the next 30 days</h2>
+    <p>Each tag is a new match at its closing date. Red tags close within 7 d=
+ays. Select one to jump to it.</p>
+    <div class=3D"scrollx"><div class=3D"track"><div class=3D"area" style=3D"=
+height:154px">
+      <div class=3D"zone" style=3D"width:23.33%"><b>Within 7 days</b></div>
+      <ol class=3D"marks" aria-label=3D"New matches by closing date"><li><a c=
+lass=3D"mk soon" href=3D"#TR-2026-006" style=3D"left:10.00%;top:0px"><span cl=
+ass=3D"vh">Access control and fire alarm system for administrative block, clo=
+ses </span>30 Dec</a></li><li><a class=3D"mk soon" href=3D"#TR-2026-003" styl=
+e=3D"left:13.33%;top:48px"><span class=3D"vh">Electrical wiring and LED light=
+ing retrofit, 12 school buildings, closes </span>31 Dec</a></li><li><a class=
+=3D"mk" href=3D"#TR-2026-005" style=3D"left:46.67%;top:0px"><span class=3D"vh=
+">Data centre power and UPS refresh, closes </span>10 Jan</a></li><li><a clas=
+s=3D"mk" href=3D"#TR-2026-002" style=3D"left:63.33%;top:0px"><span class=3D"v=
+h">Structured cabling and LAN upgrade for district hospital, closes </span>15=
+ Jan</a></li><li><a class=3D"mk" href=3D"#TR-2026-001" style=3D"left:86.67%;t=
+op:0px"><span class=3D"vh">Supply, installation and commissioning of CCTV sur=
+veillance for 40 junctions, closes </span>22 Jan</a></li><li><a class=3D"mk" =
+href=3D"#TR-2026-007" style=3D"left:96.67%;top:48px"><span class=3D"vh">Campu=
+s wifi and fibre optic ring, closes </span>25 Jan</a></li></ol>
+      <div class=3D"axis" aria-hidden=3D"true"><span class=3D"now" style=3D"l=
+eft:0%">Today</span><span style=3D"left:23.33%">3 Jan</span><span style=3D"le=
+ft:46.67%">10 Jan</span><span style=3D"left:70.00%">17 Jan</span><span style=
+=3D"left:93.33%">24 Jan</span></div>
+    </div></div></div><p class=3D"later">2 more matches close later than 30 d=
+ays.</p>
+  </section>
+</div>
 </header>
+<div class=3D"wrap">
+<div class=3D"notes">
+  <p class=3D"note sample"><svg width=3D"18" height=3D"18" viewBox=3D"0 0 18 =
+18" aria-hidden=3D"true" focusable=3D"false"><circle cx=3D"9" cy=3D"9" r=3D"8=
+" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2"/><path d=3D"M9 4.5=
+v5.5M9 12.5v1" stroke=3D"currentColor" stroke-width=3D"2"/></svg><span>Built =
+from the invented sample tender file. None of these tenders, issuers or conta=
+cts are real.</span></p>
+  <p class=3D"note"><svg width=3D"18" height=3D"18" viewBox=3D"0 0 18 18" ari=
+a-hidden=3D"true" focusable=3D"false"><path d=3D"M4 1.5h7l4 4v11H4z" fill=3D"=
+none" stroke=3D"currentColor" stroke-width=3D"1.8"/><path d=3D"M7 9h5M7 12h5"=
+ stroke=3D"currentColor" stroke-width=3D"1.6"/></svg><span>The official tende=
+r document on the issuing portal is always authoritative. Check eligibility, =
+dates, values and required documents there before you bid.</span></p>
+</div>
 <main>
 <section aria-labelledby=3D"m">
-  <h2 id=3D"m">New matches</h2>
-  <p class=3D"hint">Scored 70 or more. Amber edge means it closes within a we=
-ek.</p>
+  <h2 class=3D"sec" id=3D"m">New matches</h2>
+  <p class=3D"hint">Scored 70 or more. A red edge and a Closes soon stamp mea=
+n it closes within 7 days.</p>
   <ul class=3D"legend" aria-label=3D"Score colours"><li style=3D"--sw:var(--c=
 -relevance)">Relevance</li><li style=3D"--sw:var(--c-location)">Location</li>=
 <li style=3D"--sw:var(--c-value)">Value</li><li style=3D"--sw:var(--c-eligibi=
@@ -271,194 +433,233 @@ lity)">Eligibility</li><li style=3D"--sw:var(--c-deadline)">Deadline</li><li =
 style=3D"--sw:var(--c-emd)">EMD</li></ul>
  =20
 <article class=3D"tender" id=3D"TR-2026-002">
-  <div class=3D"days"><b>19</b><span>days left</span></div>
+  <div class=3D"seal" aria-hidden=3D"true"><b>100</b><small>of 100</small></d=
+iv>
   <div>
-    <p class=3D"title">Structured cabling and LAN upgrade for district hospit=
-al</p>
-    <p class=3D"meta">Kondapalli District Hospital Society (fictional), Konda=
-palli, Andhra Pradesh</p>
-    <p class=3D"meta">Value <strong>=E2=82=B932.00 L</strong>, EMD <strong>=
-=E2=82=B964,000</strong>, due <strong>15 Jan 2027</strong>, <span class=3D"re=
-f">ref TR-2026-002</span></p>
-  </div>
-  <div class=3D"score">100<small>of 100</small></div>
-  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 35=
-, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"wid=
-th:35.00%;background:var(--c-relevance)" title=3D"Relevance 35.0"></i><i styl=
-e=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i><=
-i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><=
-i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility=
- 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"De=
-adline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"E=
-MD 10.0"></i></div>
-  <details><summary>Why this score</summary>
-    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
-ce)">Relevance</td><td class=3D"pts">35.0 of 35</td><td>Matches 6 capability =
-keyword(s): structured cabling, networking, lan, wifi, ups, server (TF-IDF si=
-milarity 0.36)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-location=
-)">Location</td><td class=3D"pts">15.0 of 15</td><td>Andhra Pradesh is a serv=
-ed state</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value<=
-/td><td class=3D"pts">15.0 of 15</td><td>Value =E2=82=B932.00 L is within tar=
-get band =E2=82=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" sty=
-le=3D"--sw:var(--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15=
-</td><td>Eligible: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B91.00 Cr, 6 &gt;=
-=3D 3 years, certifications: ISO 9001</td></tr><tr><td class=3D"name" style=
+    <h3 class=3D"title">Structured cabling and LAN upgrade for district hospi=
+tal</h3>
+    <p class=3D"org">Kondapalli District Hospital Society (fictional)</p>
+    <p class=3D"vh">Score 100 of 100.</p>
+    <div class=3D"when">
+      <div class=3D"left">19 <small>days left</small></div>
+      <div><span>Bid closes</span>15 Jan 2027</div>
+     =20
+    </div>
+    <dl class=3D"kv">
+      <div><dt>Location</dt><dd>Kondapalli, Andhra Pradesh</dd></div>
+      <div><dt>Estimated value</dt><dd>=E2=82=B932.00 L</dd></div>
+      <div><dt>EMD</dt><dd>=E2=82=B964,000</dd></div>
+      <div><dt>Reference</dt><dd class=3D"ref">TR-2026-002</dd></div>
+    </dl>
+    <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance =
+35, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"w=
+idth:35.00%;background:var(--c-relevance)" title=3D"Relevance 35.0"></i><i st=
+yle=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i=
+><i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i=
+><i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibili=
+ty 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"=
+Deadline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D=
+"EMD 10.0"></i></div>
+    <details><summary>Why this score</summary>
+      <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relev=
+ance)">Relevance</td><td class=3D"pts">35.0 of 35</td><td>Matches 6 capabilit=
+y keyword(s): structured cabling, networking, lan, wifi, ups, server (TF-IDF =
+similarity 0.36)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-locati=
+on)">Location</td><td class=3D"pts">15.0 of 15</td><td>Andhra Pradesh is a se=
+rved state</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Valu=
+e</td><td class=3D"pts">15.0 of 15</td><td>Value =E2=82=B932.00 L is within t=
+arget band =E2=82=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" s=
+tyle=3D"--sw:var(--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of =
+15</td><td>Eligible: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B91.00 Cr, 6 &g=
+t;=3D 3 years, certifications: ISO 9001</td></tr><tr><td class=3D"name" style=
 =3D"--sw:var(--c-deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td=
 >19 days left (&gt;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--s=
 w:var(--c-emd)">EMD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B964,=
 000 within budget =E2=82=B93.00 L</td></tr></table>
-    <p class=3D"meta">Contact tenders-02@example.com, +91 90000 00002</p>
-  </details>
+      <p class=3D"contact">Contact tenders-02@example.com, +91 90000 00002</p>
+    </details>
+  </div>
 </article>
 <article class=3D"tender" id=3D"TR-2026-005">
-  <div class=3D"days"><b>14</b><span>days left</span></div>
+  <div class=3D"seal" aria-hidden=3D"true"><b>100</b><small>of 100</small></d=
+iv>
   <div>
-    <p class=3D"title">Data centre power and UPS refresh</p>
-    <p class=3D"meta">Nallamala Institute of Technology (fictional), Nallamal=
-a, Telangana</p>
-    <p class=3D"meta">Value <strong>=E2=82=B965.00 L</strong>, EMD <strong>=
-=E2=82=B91.30 L</strong>, due <strong>10 Jan 2027</strong>, <span class=3D"re=
-f">ref TR-2026-005</span></p>
-  </div>
-  <div class=3D"score">100<small>of 100</small></div>
-  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 35=
-, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"wid=
-th:35.00%;background:var(--c-relevance)" title=3D"Relevance 35.0"></i><i styl=
-e=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i><=
-i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><=
-i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility=
- 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"De=
-adline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"E=
-MD 10.0"></i></div>
-  <details><summary>Why this score</summary>
-    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
-ce)">Relevance</td><td class=3D"pts">35.0 of 35</td><td>Matches 5 capability =
-keyword(s): electrical installation, ups, data centre, server, earthing (TF-I=
-DF similarity 0.36)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-loc=
-ation)">Location</td><td class=3D"pts">15.0 of 15</td><td>Telangana is a serv=
-ed state</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value<=
-/td><td class=3D"pts">15.0 of 15</td><td>Value =E2=82=B965.00 L is within tar=
-get band =E2=82=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" sty=
-le=3D"--sw:var(--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15=
-</td><td>Eligible: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B92.00 Cr, 6 &gt;=
-=3D 4 years, certifications: ISO 9001</td></tr><tr><td class=3D"name" style=
+    <h3 class=3D"title">Data centre power and UPS refresh</h3>
+    <p class=3D"org">Nallamala Institute of Technology (fictional)</p>
+    <p class=3D"vh">Score 100 of 100.</p>
+    <div class=3D"when">
+      <div class=3D"left">14 <small>days left</small></div>
+      <div><span>Bid closes</span>10 Jan 2027</div>
+     =20
+    </div>
+    <dl class=3D"kv">
+      <div><dt>Location</dt><dd>Nallamala, Telangana</dd></div>
+      <div><dt>Estimated value</dt><dd>=E2=82=B965.00 L</dd></div>
+      <div><dt>EMD</dt><dd>=E2=82=B91.30 L</dd></div>
+      <div><dt>Reference</dt><dd class=3D"ref">TR-2026-005</dd></div>
+    </dl>
+    <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance =
+35, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"w=
+idth:35.00%;background:var(--c-relevance)" title=3D"Relevance 35.0"></i><i st=
+yle=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i=
+><i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i=
+><i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibili=
+ty 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"=
+Deadline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D=
+"EMD 10.0"></i></div>
+    <details><summary>Why this score</summary>
+      <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relev=
+ance)">Relevance</td><td class=3D"pts">35.0 of 35</td><td>Matches 5 capabilit=
+y keyword(s): electrical installation, ups, data centre, server, earthing (TF=
+-IDF similarity 0.36)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-l=
+ocation)">Location</td><td class=3D"pts">15.0 of 15</td><td>Telangana is a se=
+rved state</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Valu=
+e</td><td class=3D"pts">15.0 of 15</td><td>Value =E2=82=B965.00 L is within t=
+arget band =E2=82=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" s=
+tyle=3D"--sw:var(--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of =
+15</td><td>Eligible: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B92.00 Cr, 6 &g=
+t;=3D 4 years, certifications: ISO 9001</td></tr><tr><td class=3D"name" style=
 =3D"--sw:var(--c-deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td=
 >14 days left (&gt;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--s=
 w:var(--c-emd)">EMD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B91.3=
 0 L within budget =E2=82=B93.00 L</td></tr></table>
-    <p class=3D"meta">Contact tenders-05@example.com, +91 90000 00005</p>
-  </details>
+      <p class=3D"contact">Contact tenders-05@example.com, +91 90000 00005</p>
+    </details>
+  </div>
 </article>
 <article class=3D"tender" id=3D"TR-2026-001">
-  <div class=3D"days"><b>26</b><span>days left</span></div>
+  <div class=3D"seal" aria-hidden=3D"true"><b>96</b><small>of 100</small></di=
+v>
   <div>
-    <p class=3D"title">Supply, installation and commissioning of CCTV surveil=
-lance for 40 junctions</p>
-    <p class=3D"meta">Sundarnagar Smart City Corporation (fictional), Sundarn=
-agar, Telangana</p>
-    <p class=3D"meta">Value <strong>=E2=82=B985.00 L</strong>, EMD <strong>=
-=E2=82=B91.70 L</strong>, due <strong>22 Jan 2027</strong>, <span class=3D"re=
-f">ref TR-2026-001</span></p>
+    <h3 class=3D"title">Supply, installation and commissioning of CCTV survei=
+llance for 40 junctions</h3>
+    <p class=3D"org">Sundarnagar Smart City Corporation (fictional)</p>
+    <p class=3D"vh">Score 96 of 100.</p>
+    <div class=3D"when">
+      <div class=3D"left">26 <small>days left</small></div>
+      <div><span>Bid closes</span>22 Jan 2027</div>
+     =20
+    </div>
+    <dl class=3D"kv">
+      <div><dt>Location</dt><dd>Sundarnagar, Telangana</dd></div>
+      <div><dt>Estimated value</dt><dd>=E2=82=B985.00 L</dd></div>
+      <div><dt>EMD</dt><dd>=E2=82=B91.70 L</dd></div>
+      <div><dt>Reference</dt><dd class=3D"ref">TR-2026-001</dd></div>
+    </dl>
+    <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance =
+31, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"w=
+idth:30.83%;background:var(--c-relevance)" title=3D"Relevance 30.8"></i><i st=
+yle=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i=
+><i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i=
+><i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibili=
+ty 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"=
+Deadline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D=
+"EMD 10.0"></i></div>
+    <details><summary>Why this score</summary>
+      <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relev=
+ance)">Relevance</td><td class=3D"pts">30.8 of 35</td><td>Matches 3 capabilit=
+y keyword(s): cctv, surveillance, fibre optic (TF-IDF similarity 0.21)</td></=
+tr><tr><td class=3D"name" style=3D"--sw:var(--c-location)">Location</td><td c=
+lass=3D"pts">15.0 of 15</td><td>Telangana is a served state</td></tr><tr><td =
+class=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D"pts">15.0=
+ of 15</td><td>Value =E2=82=B985.00 L is within target band =E2=82=B95.00 L-=
+=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-eligib=
+ility)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eligible: turnov=
+er =E2=82=B93.50 Cr &gt;=3D =E2=82=B92.00 Cr, 6 &gt;=3D 3 years, certificatio=
+ns: ISO 9001</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-deadline)"=
+>Deadline</td><td class=3D"pts">10.0 of 10</td><td>26 days left (&gt;=3D 7 ne=
+eded)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-emd)">EMD</td><td=
+ class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B91.70 L within budget =E2=82=B9=
+3.00 L</td></tr></table>
+      <p class=3D"contact">Contact tenders-01@example.com, +91 90000 00001</p>
+    </details>
   </div>
-  <div class=3D"score">96<small>of 100</small></div>
-  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 31=
-, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"wid=
-th:30.83%;background:var(--c-relevance)" title=3D"Relevance 30.8"></i><i styl=
-e=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i><=
-i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><=
-i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility=
- 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"De=
-adline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"E=
-MD 10.0"></i></div>
-  <details><summary>Why this score</summary>
-    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
-ce)">Relevance</td><td class=3D"pts">30.8 of 35</td><td>Matches 3 capability =
-keyword(s): cctv, surveillance, fibre optic (TF-IDF similarity 0.21)</td></tr=
-><tr><td class=3D"name" style=3D"--sw:var(--c-location)">Location</td><td cla=
-ss=3D"pts">15.0 of 15</td><td>Telangana is a served state</td></tr><tr><td cl=
-ass=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D"pts">15.0 o=
-f 15</td><td>Value =E2=82=B985.00 L is within target band =E2=82=B95.00 L-=E2=
-=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-eligibili=
-ty)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eligible: turnover =
-=E2=82=B93.50 Cr &gt;=3D =E2=82=B92.00 Cr, 6 &gt;=3D 3 years, certifications:=
- ISO 9001</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-deadline)">De=
-adline</td><td class=3D"pts">10.0 of 10</td><td>26 days left (&gt;=3D 7 neede=
-d)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-emd)">EMD</td><td cl=
-ass=3D"pts">10.0 of 10</td><td>EMD =E2=82=B91.70 L within budget =E2=82=B93.0=
-0 L</td></tr></table>
-    <p class=3D"meta">Contact tenders-01@example.com, +91 90000 00001</p>
-  </details>
 </article>
 <article class=3D"tender urgent" id=3D"TR-2026-003">
-  <div class=3D"days"><b>4</b><span>days left</span></div>
+  <div class=3D"seal" aria-hidden=3D"true"><b>95</b><small>of 100</small></di=
+v>
   <div>
-    <p class=3D"title">Electrical wiring and LED lighting retrofit, 12 school=
- buildings<span class=3D"flag">Closes soon</span></p>
-    <p class=3D"meta">Krishnapuram Municipal Council (fictional), Krishnapura=
-m, Telangana</p>
-    <p class=3D"meta">Value <strong>=E2=82=B948.00 L</strong>, EMD <strong>=
-=E2=82=B996,000</strong>, due <strong>31 Dec 2026</strong>, <span class=3D"re=
-f">ref TR-2026-003</span></p>
+    <h3 class=3D"title">Electrical wiring and LED lighting retrofit, 12 schoo=
+l buildings</h3>
+    <p class=3D"org">Krishnapuram Municipal Council (fictional)</p>
+    <p class=3D"vh">Score 95 of 100. Closes within a week.</p>
+    <div class=3D"when">
+      <div class=3D"left">4 <small>days left</small></div>
+      <div><span>Bid closes</span>31 Dec 2026</div>
+      <span class=3D"stamp">Closes soon</span>
+    </div>
+    <dl class=3D"kv">
+      <div><dt>Location</dt><dd>Krishnapuram, Telangana</dd></div>
+      <div><dt>Estimated value</dt><dd>=E2=82=B948.00 L</dd></div>
+      <div><dt>EMD</dt><dd>=E2=82=B996,000</dd></div>
+      <div><dt>Reference</dt><dd class=3D"ref">TR-2026-003</dd></div>
+    </dl>
+    <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance =
+34, Location 15, Value 15, Eligibility 15, Deadline 6, EMD 10"><i style=3D"wi=
+dth:34.46%;background:var(--c-relevance)" title=3D"Relevance 34.5"></i><i sty=
+le=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i>=
+<i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i>=
+<i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibilit=
+y 15.0"></i><i style=3D"width:5.71%;background:var(--c-deadline)" title=3D"De=
+adline 5.7"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"EM=
+D 10.0"></i></div>
+    <details><summary>Why this score</summary>
+      <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relev=
+ance)">Relevance</td><td class=3D"pts">34.5 of 35</td><td>Matches 3 capabilit=
+y keyword(s): electrical wiring, led lighting, earthing (TF-IDF similarity 0.=
+33)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-location)">Location=
+</td><td class=3D"pts">15.0 of 15</td><td>Telangana is a served state</td></t=
+r><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D=
+"pts">15.0 of 15</td><td>Value =E2=82=B948.00 L is within target band =E2=82=
+=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:var(=
+--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eligib=
+le: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B91.50 Cr, 6 &gt;=3D 5 years, ce=
+rtifications: Electrical Contractor Licence Class A</td></tr><tr><td class=3D=
+"name" style=3D"--sw:var(--c-deadline)">Deadline</td><td class=3D"pts">5.7 of=
+ 10</td><td>Only 4 day(s) left - penalised (needs 7 days to prepare)</td></tr=
+><tr><td class=3D"name" style=3D"--sw:var(--c-emd)">EMD</td><td class=3D"pts"=
+>10.0 of 10</td><td>EMD =E2=82=B996,000 within budget =E2=82=B93.00 L</td></t=
+r></table>
+      <p class=3D"contact">Contact tenders-03@example.com, +91 90000 00003</p>
+    </details>
   </div>
-  <div class=3D"score">95<small>of 100</small></div>
-  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 34=
-, Location 15, Value 15, Eligibility 15, Deadline 6, EMD 10"><i style=3D"widt=
-h:34.46%;background:var(--c-relevance)" title=3D"Relevance 34.5"></i><i style=
-=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i><i=
- style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><i=
- style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility =
-15.0"></i><i style=3D"width:5.71%;background:var(--c-deadline)" title=3D"Dead=
-line 5.7"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"EMD =
-10.0"></i></div>
-  <details><summary>Why this score</summary>
-    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
-ce)">Relevance</td><td class=3D"pts">34.5 of 35</td><td>Matches 3 capability =
-keyword(s): electrical wiring, led lighting, earthing (TF-IDF similarity 0.33=
-)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-location)">Location</=
-td><td class=3D"pts">15.0 of 15</td><td>Telangana is a served state</td></tr>=
-<tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D"p=
-ts">15.0 of 15</td><td>Value =E2=82=B948.00 L is within target band =E2=82=B9=
-5.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c=
--eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eligible:=
- turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B91.50 Cr, 6 &gt;=3D 5 years, certi=
-fications: Electrical Contractor Licence Class A</td></tr><tr><td class=3D"na=
-me" style=3D"--sw:var(--c-deadline)">Deadline</td><td class=3D"pts">5.7 of 10=
-</td><td>Only 4 day(s) left - penalised (needs 7 days to prepare)</td></tr><t=
-r><td class=3D"name" style=3D"--sw:var(--c-emd)">EMD</td><td class=3D"pts">10=
-.0 of 10</td><td>EMD =E2=82=B996,000 within budget =E2=82=B93.00 L</td></tr><=
-/table>
-    <p class=3D"meta">Contact tenders-03@example.com, +91 90000 00003</p>
-  </details>
 </article>
 <article class=3D"tender urgent" id=3D"TR-2026-006">
-  <div class=3D"days"><b>3</b><span>days left</span></div>
+  <div class=3D"seal" aria-hidden=3D"true"><b>93</b><small>of 100</small></di=
+v>
   <div>
-    <p class=3D"title">Access control and fire alarm system for administrativ=
-e block<span class=3D"flag">Closes soon</span></p>
-    <p class=3D"meta">Seshadri Public Library Board (fictional), Seshadripet,=
- Telangana</p>
-    <p class=3D"meta">Value <strong>=E2=82=B919.00 L</strong>, EMD <strong>=
-=E2=82=B938,000</strong>, due <strong>30 Dec 2026</strong>, <span class=3D"re=
-f">ref TR-2026-006</span></p>
-  </div>
-  <div class=3D"score">93<small>of 100</small></div>
-  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 34=
-, Location 15, Value 15, Eligibility 15, Deadline 4, EMD 10"><i style=3D"widt=
-h:33.84%;background:var(--c-relevance)" title=3D"Relevance 33.8"></i><i style=
-=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i><i=
- style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><i=
- style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility =
-15.0"></i><i style=3D"width:4.29%;background:var(--c-deadline)" title=3D"Dead=
-line 4.3"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"EMD =
-10.0"></i></div>
-  <details><summary>Why this score</summary>
-    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
-ce)">Relevance</td><td class=3D"pts">33.8 of 35</td><td>Matches 3 capability =
-keyword(s): cctv, access control, fire alarm (TF-IDF similarity 0.31)</td></t=
-r><tr><td class=3D"name" style=3D"--sw:var(--c-location)">Location</td><td cl=
-ass=3D"pts">15.0 of 15</td><td>Telangana is a served state</td></tr><tr><td c=
-lass=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D"pts">15.0 =
-of 15</td><td>Value =E2=82=B919.00 L is within target band =E2=82=B95.00 L-=
+    <h3 class=3D"title">Access control and fire alarm system for administrati=
+ve block</h3>
+    <p class=3D"org">Seshadri Public Library Board (fictional)</p>
+    <p class=3D"vh">Score 93 of 100. Closes within a week.</p>
+    <div class=3D"when">
+      <div class=3D"left">3 <small>days left</small></div>
+      <div><span>Bid closes</span>30 Dec 2026</div>
+      <span class=3D"stamp">Closes soon</span>
+    </div>
+    <dl class=3D"kv">
+      <div><dt>Location</dt><dd>Seshadripet, Telangana</dd></div>
+      <div><dt>Estimated value</dt><dd>=E2=82=B919.00 L</dd></div>
+      <div><dt>EMD</dt><dd>=E2=82=B938,000</dd></div>
+      <div><dt>Reference</dt><dd class=3D"ref">TR-2026-006</dd></div>
+    </dl>
+    <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance =
+34, Location 15, Value 15, Eligibility 15, Deadline 4, EMD 10"><i style=3D"wi=
+dth:33.84%;background:var(--c-relevance)" title=3D"Relevance 33.8"></i><i sty=
+le=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i>=
+<i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i>=
+<i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibilit=
+y 15.0"></i><i style=3D"width:4.29%;background:var(--c-deadline)" title=3D"De=
+adline 4.3"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"EM=
+D 10.0"></i></div>
+    <details><summary>Why this score</summary>
+      <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relev=
+ance)">Relevance</td><td class=3D"pts">33.8 of 35</td><td>Matches 3 capabilit=
+y keyword(s): cctv, access control, fire alarm (TF-IDF similarity 0.31)</td><=
+/tr><tr><td class=3D"name" style=3D"--sw:var(--c-location)">Location</td><td =
+class=3D"pts">15.0 of 15</td><td>Telangana is a served state</td></tr><tr><td=
+ class=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D"pts">15.=
+0 of 15</td><td>Value =E2=82=B919.00 L is within target band =E2=82=B95.00 L-=
 =E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-eligib=
 ility)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eligible: turnov=
 er =E2=82=B93.50 Cr &gt;=3D =E2=82=B950.00 L, 6 &gt;=3D 2 years, certificatio=
@@ -467,135 +668,161 @@ ine)">Deadline</td><td class=3D"pts">4.3 of 10</td><td>Only 3 day(s) left - p=
 enalised (needs 7 days to prepare)</td></tr><tr><td class=3D"name" style=3D"-=
 -sw:var(--c-emd)">EMD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B93=
 8,000 within budget =E2=82=B93.00 L</td></tr></table>
-    <p class=3D"meta">Contact tenders-06@example.com, +91 90000 00006</p>
-  </details>
+      <p class=3D"contact">Contact tenders-06@example.com, +91 90000 00006</p>
+    </details>
+  </div>
 </article>
 <article class=3D"tender" id=3D"TR-2026-004">
-  <div class=3D"days"><b>34</b><span>days left</span></div>
+  <div class=3D"seal" aria-hidden=3D"true"><b>92</b><small>of 100</small></di=
+v>
   <div>
-    <p class=3D"title">Solar street lighting along municipal ring corridor</p>
-    <p class=3D"meta">Godavari Valley Water Board (fictional), Rajavaram, And=
-hra Pradesh</p>
-    <p class=3D"meta">Value <strong>=E2=82=B91.20 Cr</strong>, EMD <strong>=
-=E2=82=B92.40 L</strong>, due <strong>30 Jan 2027</strong>, <span class=3D"re=
-f">ref TR-2026-004</span></p>
+    <h3 class=3D"title">Solar street lighting along municipal ring corridor</=
+h3>
+    <p class=3D"org">Godavari Valley Water Board (fictional)</p>
+    <p class=3D"vh">Score 92 of 100.</p>
+    <div class=3D"when">
+      <div class=3D"left">34 <small>days left</small></div>
+      <div><span>Bid closes</span>30 Jan 2027</div>
+     =20
+    </div>
+    <dl class=3D"kv">
+      <div><dt>Location</dt><dd>Rajavaram, Andhra Pradesh</dd></div>
+      <div><dt>Estimated value</dt><dd>=E2=82=B91.20 Cr</dd></div>
+      <div><dt>EMD</dt><dd>=E2=82=B92.40 L</dd></div>
+      <div><dt>Reference</dt><dd class=3D"ref">TR-2026-004</dd></div>
+    </dl>
+    <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance =
+27, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"w=
+idth:26.83%;background:var(--c-relevance)" title=3D"Relevance 26.8"></i><i st=
+yle=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i=
+><i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i=
+><i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibili=
+ty 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"=
+Deadline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D=
+"EMD 10.0"></i></div>
+    <details><summary>Why this score</summary>
+      <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relev=
+ance)">Relevance</td><td class=3D"pts">26.8 of 35</td><td>Matches 2 capabilit=
+y keyword(s): solar, street lighting (TF-IDF similarity 0.36)</td></tr><tr><t=
+d class=3D"name" style=3D"--sw:var(--c-location)">Location</td><td class=3D"p=
+ts">15.0 of 15</td><td>Andhra Pradesh is a served state</td></tr><tr><td clas=
+s=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D"pts">15.0 of =
+15</td><td>Value =E2=82=B91.20 Cr is within target band =E2=82=B95.00 L-=E2=
+=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-eligibili=
+ty)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eligible: turnover =
+=E2=82=B93.50 Cr &gt;=3D =E2=82=B93.00 Cr, 6 &gt;=3D 5 years, certifications:=
+ Electrical Contractor Licence Class A</td></tr><tr><td class=3D"name" style=
+=3D"--sw:var(--c-deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td=
+>34 days left (&gt;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--s=
+w:var(--c-emd)">EMD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B92.4=
+0 L within budget =E2=82=B93.00 L</td></tr></table>
+      <p class=3D"contact">Contact tenders-04@example.com, +91 90000 00004</p>
+    </details>
   </div>
-  <div class=3D"score">92<small>of 100</small></div>
-  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 27=
-, Location 15, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"wid=
-th:26.83%;background:var(--c-relevance)" title=3D"Relevance 26.8"></i><i styl=
-e=3D"width:15.00%;background:var(--c-location)" title=3D"Location 15.0"></i><=
-i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><=
-i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility=
- 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"De=
-adline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"E=
-MD 10.0"></i></div>
-  <details><summary>Why this score</summary>
-    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
-ce)">Relevance</td><td class=3D"pts">26.8 of 35</td><td>Matches 2 capability =
-keyword(s): solar, street lighting (TF-IDF similarity 0.36)</td></tr><tr><td =
-class=3D"name" style=3D"--sw:var(--c-location)">Location</td><td class=3D"pts=
-">15.0 of 15</td><td>Andhra Pradesh is a served state</td></tr><tr><td class=
-=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D"pts">15.0 of 1=
-5</td><td>Value =E2=82=B91.20 Cr is within target band =E2=82=B95.00 L-=E2=82=
-=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-eligibility)=
-">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eligible: turnover =E2=
-=82=B93.50 Cr &gt;=3D =E2=82=B93.00 Cr, 6 &gt;=3D 5 years, certifications: El=
-ectrical Contractor Licence Class A</td></tr><tr><td class=3D"name" style=3D"=
---sw:var(--c-deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td>34 =
-days left (&gt;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--sw:va=
-r(--c-emd)">EMD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B92.40 L =
-within budget =E2=82=B93.00 L</td></tr></table>
-    <p class=3D"meta">Contact tenders-04@example.com, +91 90000 00004</p>
-  </details>
 </article>
 <article class=3D"tender" id=3D"TR-2026-008">
-  <div class=3D"days"><b>40</b><span>days left</span></div>
+  <div class=3D"seal" aria-hidden=3D"true"><b>90</b><small>of 100</small></di=
+v>
   <div>
-    <p class=3D"title">Pan-India rollout of branch CCTV and networking kits</=
-p>
-    <p class=3D"meta">Vindhya Cooperative Bank Federation (fictional), Pan-In=
-dia</p>
-    <p class=3D"meta">Value <strong>=E2=82=B91.50 Cr</strong>, EMD <strong>=
-=E2=82=B92.50 L</strong>, due <strong>05 Feb 2027</strong>, <span class=3D"re=
-f">ref TR-2026-008</span></p>
+    <h3 class=3D"title">Pan-India rollout of branch CCTV and networking kits<=
+/h3>
+    <p class=3D"org">Vindhya Cooperative Bank Federation (fictional)</p>
+    <p class=3D"vh">Score 90 of 100.</p>
+    <div class=3D"when">
+      <div class=3D"left">40 <small>days left</small></div>
+      <div><span>Bid closes</span>05 Feb 2027</div>
+     =20
+    </div>
+    <dl class=3D"kv">
+      <div><dt>Location</dt><dd>Pan-India</dd></div>
+      <div><dt>Estimated value</dt><dd>=E2=82=B91.50 Cr</dd></div>
+      <div><dt>EMD</dt><dd>=E2=82=B92.50 L</dd></div>
+      <div><dt>Reference</dt><dd class=3D"ref">TR-2026-008</dd></div>
+    </dl>
+    <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance =
+28, Location 11, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"w=
+idth:28.35%;background:var(--c-relevance)" title=3D"Relevance 28.4"></i><i st=
+yle=3D"width:11.25%;background:var(--c-location)" title=3D"Location 11.2"></i=
+><i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i=
+><i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibili=
+ty 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"=
+Deadline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D=
+"EMD 10.0"></i></div>
+    <details><summary>Why this score</summary>
+      <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relev=
+ance)">Relevance</td><td class=3D"pts">28.4 of 35</td><td>Matches 3 capabilit=
+y keyword(s): cctv, networking, ups (TF-IDF similarity 0.13)</td></tr><tr><td=
+ class=3D"name" style=3D"--sw:var(--c-location)">Location</td><td class=3D"pt=
+s">11.2 of 15</td><td>Pan-India tender: executable from served states</td></t=
+r><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D=
+"pts">15.0 of 15</td><td>Value =E2=82=B91.50 Cr is within target band =E2=82=
+=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:var(=
+--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eligib=
+le: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B93.00 Cr, 6 &gt;=3D 5 years, ce=
+rtifications: ISO 9001</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-=
+deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td>40 days left (&g=
+t;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-emd)">E=
+MD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B92.50 L within budget=
+ =E2=82=B93.00 L</td></tr></table>
+      <p class=3D"contact">Contact tenders-08@example.com, +91 90000 00008</p>
+    </details>
   </div>
-  <div class=3D"score">90<small>of 100</small></div>
-  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 28=
-, Location 11, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"wid=
-th:28.35%;background:var(--c-relevance)" title=3D"Relevance 28.4"></i><i styl=
-e=3D"width:11.25%;background:var(--c-location)" title=3D"Location 11.2"></i><=
-i style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><=
-i style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility=
- 15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"De=
-adline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"E=
-MD 10.0"></i></div>
-  <details><summary>Why this score</summary>
-    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
-ce)">Relevance</td><td class=3D"pts">28.4 of 35</td><td>Matches 3 capability =
-keyword(s): cctv, networking, ups (TF-IDF similarity 0.13)</td></tr><tr><td c=
-lass=3D"name" style=3D"--sw:var(--c-location)">Location</td><td class=3D"pts"=
->11.2 of 15</td><td>Pan-India tender: executable from served states</td></tr>=
-<tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value</td><td class=3D"p=
-ts">15.0 of 15</td><td>Value =E2=82=B91.50 Cr is within target band =E2=82=B9=
-5.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c=
--eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eligible:=
- turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B93.00 Cr, 6 &gt;=3D 5 years, certi=
-fications: ISO 9001</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-dea=
-dline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td>40 days left (&gt;=
-=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-emd)">EMD=
-</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B92.50 L within budget =
-=E2=82=B93.00 L</td></tr></table>
-    <p class=3D"meta">Contact tenders-08@example.com, +91 90000 00008</p>
-  </details>
 </article>
 <article class=3D"tender" id=3D"TR-2026-007">
-  <div class=3D"days"><b>29</b><span>days left</span></div>
+  <div class=3D"seal" aria-hidden=3D"true"><b>89</b><small>of 100</small></di=
+v>
   <div>
-    <p class=3D"title">Campus wifi and fibre optic ring</p>
-    <p class=3D"meta">Palmyra Agricultural University (fictional), Palmyra Na=
-gar, Karnataka</p>
-    <p class=3D"meta">Value <strong>=E2=82=B990.00 L</strong>, EMD <strong>=
-=E2=82=B91.80 L</strong>, due <strong>25 Jan 2027</strong>, <span class=3D"re=
-f">ref TR-2026-007</span></p>
+    <h3 class=3D"title">Campus wifi and fibre optic ring</h3>
+    <p class=3D"org">Palmyra Agricultural University (fictional)</p>
+    <p class=3D"vh">Score 89 of 100.</p>
+    <div class=3D"when">
+      <div class=3D"left">29 <small>days left</small></div>
+      <div><span>Bid closes</span>25 Jan 2027</div>
+     =20
+    </div>
+    <dl class=3D"kv">
+      <div><dt>Location</dt><dd>Palmyra Nagar, Karnataka</dd></div>
+      <div><dt>Estimated value</dt><dd>=E2=82=B990.00 L</dd></div>
+      <div><dt>EMD</dt><dd>=E2=82=B91.80 L</dd></div>
+      <div><dt>Reference</dt><dd class=3D"ref">TR-2026-007</dd></div>
+    </dl>
+    <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance =
+32, Location 8, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"wi=
+dth:32.00%;background:var(--c-relevance)" title=3D"Relevance 32.0"></i><i sty=
+le=3D"width:7.50%;background:var(--c-location)" title=3D"Location 7.5"></i><i=
+ style=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><i=
+ style=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility =
+15.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"Dea=
+dline 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"EM=
+D 10.0"></i></div>
+    <details><summary>Why this score</summary>
+      <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relev=
+ance)">Relevance</td><td class=3D"pts">32.0 of 35</td><td>Matches 4 capabilit=
+y keyword(s): networking, lan, wifi, fibre optic (TF-IDF similarity 0.25)</td=
+></tr><tr><td class=3D"name" style=3D"--sw:var(--c-location)">Location</td><t=
+d class=3D"pts">7.5 of 15</td><td>Karnataka is a nearby (not primary) state</=
+td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value</td><td cl=
+ass=3D"pts">15.0 of 15</td><td>Value =E2=82=B990.00 L is within target band =
+=E2=82=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--s=
+w:var(--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>=
+Eligible: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B92.50 Cr, 6 &gt;=3D 5 yea=
+rs, certifications: ISO 9001</td></tr><tr><td class=3D"name" style=3D"--sw:va=
+r(--c-deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td>29 days le=
+ft (&gt;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-e=
+md)">EMD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B91.80 L within =
+budget =E2=82=B93.00 L</td></tr></table>
+      <p class=3D"contact">Contact tenders-07@example.com, +91 90000 00007</p>
+    </details>
   </div>
-  <div class=3D"score">89<small>of 100</small></div>
-  <div class=3D"bar" role=3D"img" aria-label=3D"Score breakdown: Relevance 32=
-, Location 8, Value 15, Eligibility 15, Deadline 10, EMD 10"><i style=3D"widt=
-h:32.00%;background:var(--c-relevance)" title=3D"Relevance 32.0"></i><i style=
-=3D"width:7.50%;background:var(--c-location)" title=3D"Location 7.5"></i><i s=
-tyle=3D"width:15.00%;background:var(--c-value)" title=3D"Value 15.0"></i><i s=
-tyle=3D"width:15.00%;background:var(--c-eligibility)" title=3D"Eligibility 15=
-.0"></i><i style=3D"width:10.00%;background:var(--c-deadline)" title=3D"Deadl=
-ine 10.0"></i><i style=3D"width:10.00%;background:var(--c-emd)" title=3D"EMD =
-10.0"></i></div>
-  <details><summary>Why this score</summary>
-    <table class=3D"why"><tr><td class=3D"name" style=3D"--sw:var(--c-relevan=
-ce)">Relevance</td><td class=3D"pts">32.0 of 35</td><td>Matches 4 capability =
-keyword(s): networking, lan, wifi, fibre optic (TF-IDF similarity 0.25)</td><=
-/tr><tr><td class=3D"name" style=3D"--sw:var(--c-location)">Location</td><td =
-class=3D"pts">7.5 of 15</td><td>Karnataka is a nearby (not primary) state</td=
-></tr><tr><td class=3D"name" style=3D"--sw:var(--c-value)">Value</td><td clas=
-s=3D"pts">15.0 of 15</td><td>Value =E2=82=B990.00 L is within target band =E2=
-=82=B95.00 L-=E2=82=B92.00 Cr</td></tr><tr><td class=3D"name" style=3D"--sw:v=
-ar(--c-eligibility)">Eligibility</td><td class=3D"pts">15.0 of 15</td><td>Eli=
-gible: turnover =E2=82=B93.50 Cr &gt;=3D =E2=82=B92.50 Cr, 6 &gt;=3D 5 years,=
- certifications: ISO 9001</td></tr><tr><td class=3D"name" style=3D"--sw:var(-=
--c-deadline)">Deadline</td><td class=3D"pts">10.0 of 10</td><td>29 days left =
-(&gt;=3D 7 needed)</td></tr><tr><td class=3D"name" style=3D"--sw:var(--c-emd)=
-">EMD</td><td class=3D"pts">10.0 of 10</td><td>EMD =E2=82=B91.80 L within bud=
-get =E2=82=B93.00 L</td></tr></table>
-    <p class=3D"meta">Contact tenders-07@example.com, +91 90000 00007</p>
-  </details>
 </article>
 </section>
 <section aria-labelledby=3D"n">
-  <h2 id=3D"n">Near misses</h2>
+  <h2 class=3D"sec" id=3D"n">Near misses</h2>
   <p class=3D"hint">Relevant tenders that failed a rule or scored between 40 =
 and 69.</p>
   <ul class=3D"misses">
 <li class=3D"">
-  <p class=3D"title">Port-wide CCTV surveillance upgrade</p>
+  <h3 class=3D"title">Port-wide CCTV surveillance upgrade</h3>
   <span class=3D"potential">0 now, 87 if eligible</span>
   <p class=3D"meta">Coastal Ports Trust of Ravipatnam (fictional), Andhra Pra=
 desh, due 29 Jan, <span class=3D"ref">ref TR-2026-012</span></p>
@@ -603,8 +830,8 @@ desh, due 29 Jan, <span class=3D"ref">ref TR-2026-012</span></p>
  =E2=82=B93.00 L</p>
 </li>
 <li class=3D"">
-  <p class=3D"title">Smart city command centre: CCTV, networking and data cen=
-tre</p>
+  <h3 class=3D"title">Smart city command centre: CCTV, networking and data ce=
+ntre</h3>
   <span class=3D"potential">0 now, 84 if eligible</span>
   <p class=3D"meta">Sundarnagar Smart City Corporation (fictional), Telangana=
 , due 28 Jan, <span class=3D"ref">ref TR-2026-009</span></p>
@@ -612,8 +839,8 @@ tre</p>
  required =E2=82=B910.00 Cr</p>
 </li>
 <li class=3D"">
-  <p class=3D"title">Substation-adjacent electrical installation and earthing=
-</p>
+  <h3 class=3D"title">Substation-adjacent electrical installation and earthin=
+g</h3>
   <span class=3D"potential">0 now, 84 if eligible</span>
   <p class=3D"meta">Tungabhadra Power Distribution Co. (fictional), Andhra Pr=
 adesh, due 20 Jan, <span class=3D"ref">ref TR-2026-011</span></p>
@@ -621,7 +848,8 @@ adesh, due 20 Jan, <span class=3D"ref">ref TR-2026-011</span></p>
 ired</p>
 </li>
 <li class=3D"">
-  <p class=3D"title">Secure LAN and server room for revenue records office</p>
+  <h3 class=3D"title">Secure LAN and server room for revenue records office</=
+h3>
   <span class=3D"potential">0 now, 82 if eligible</span>
   <p class=3D"meta">Krishnapuram Municipal Council (fictional), Telangana, du=
 e 18 Jan, <span class=3D"ref">ref TR-2026-010</span></p>
@@ -629,7 +857,7 @@ e 18 Jan, <span class=3D"ref">ref TR-2026-010</span></p>
 1</p>
 </li>
 <li class=3D"urgent">
-  <p class=3D"title">Hostel electrical wiring and solar water heating</p>
+  <h3 class=3D"title">Hostel electrical wiring and solar water heating</h3>
   <span class=3D"potential">0 now, 82 if eligible</span>
   <p class=3D"meta">Nallamala Institute of Technology (fictional), Telangana,=
  due 02 Jan, closes soon, <span class=3D"ref">ref TR-2026-013</span></p>
@@ -637,7 +865,7 @@ e 18 Jan, <span class=3D"ref">ref TR-2026-010</span></p>
  required =E2=82=B94.00 Cr</p>
 </li>
 <li class=3D"">
-  <p class=3D"title">Minor electrical repairs in staff quarters</p>
+  <h3 class=3D"title">Minor electrical repairs in staff quarters</h3>
   <span class=3D"potential">68 of 100</span>
   <p class=3D"meta">Seshadri Public Library Board (fictional), Telangana, due=
  08 Jan, <span class=3D"ref">ref TR-2026-015</span></p>
@@ -646,7 +874,7 @@ shold. Weakest area: Value =E2=82=B91.80 L is below minimum =E2=82=B95.00 L</=
 p>
 </li>
 <li class=3D"">
-  <p class=3D"title">Wifi hotspots in bus stations, western region</p>
+  <h3 class=3D"title">Wifi hotspots in bus stations, western region</h3>
   <span class=3D"potential">64 of 100</span>
   <p class=3D"meta">Vindhya State Transport Undertaking (fictional), Gujarat,=
  due 01 Feb, <span class=3D"ref">ref TR-2026-016</span></p>
@@ -654,7 +882,7 @@ p>
 shold. Weakest area: Gujarat is outside the served regions</p>
 </li>
 <li class=3D"urgent">
-  <p class=3D"title">UPS batteries replacement</p>
+  <h3 class=3D"title">UPS batteries replacement</h3>
   <span class=3D"potential">62 of 100</span>
   <p class=3D"meta">Kondapalli District Hospital Society (fictional), Maharas=
 htra, due 29 Dec, closes soon, <span class=3D"ref">ref TR-2026-017</span></p>
@@ -663,7 +891,7 @@ shold. Weakest area: Only 2 day(s) left - penalised (needs 7 days to prepare)=
 </p>
 </li>
 <li class=3D"">
-  <p class=3D"title">CCTV for bus depots</p>
+  <h3 class=3D"title">CCTV for bus depots</h3>
   <span class=3D"potential">60 of 100</span>
   <p class=3D"meta">Vindhya State Transport Undertaking (fictional), Punjab, =
 due 14 Jan, <span class=3D"ref">ref TR-2026-014</span></p>
@@ -673,6 +901,9 @@ shold. Weakest area: Punjab is outside the served regions</p>
 </section>
 </main>
 <footer>
+  <p class=3D"auth">The official tender document on the issuing portal is alw=
+ays authoritative. Check eligibility, dates, values and required documents th=
+ere before you bid.</p>
   <p>27 tenders published by 2026-12-27 were checked: 8 new matches, 9 near m=
 isses, 0 already reported earlier, 3 expired, 2 excluded by keyword, 5 below =
 40.</p>
@@ -683,4 +914,4 @@ en to a file and not emailed.</p>
 </body>
 </html>
 
---===============9212844386244516490==--
+--===============0797967965859395393==--
