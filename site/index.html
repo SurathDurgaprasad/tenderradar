@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>tenderradar: see which tenders are worth bidding on, and why</title>
+<meta name="description" content="Free, open-source tender matcher. Scores each public tender from 0 to 100 against a company profile and explains every point. Sample data only.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Ccircle cx='15' cy='15' r='14' fill='%230F2A22'/%3E%3Ccircle cx='15' cy='15' r='10' fill='none' stroke='%239FD2B8' stroke-width='2'/%3E%3Ccircle cx='20' cy='10' r='2.6' fill='%23FF8070'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<!-- config.js is optional; the page has the same defaults built in. -->
+<script src="config.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the tenders</a>
+
+<header class="mast">
+  <svg class="rings" viewBox="0 0 360 360" aria-hidden="true" focusable="false">
+    <g fill="none" stroke="#2F5547" stroke-width="1.5"><circle cx="180" cy="180" r="170"/>
+    <circle cx="180" cy="180" r="125" stroke-dasharray="4 6"/><circle cx="180" cy="180" r="80"/>
+    <path d="M180 10V350M10 180H350"/></g>
+    <path class="sweep" d="M180 180L180 10A170 170 0 0 1 327 95Z" fill="#9FD2B8" opacity=".16"/>
+    <circle cx="262" cy="70" r="6" fill="#FF8070"/><circle cx="118" cy="132" r="5" fill="#EAF2EC"/>
+    <circle cx="226" cy="246" r="5" fill="#EAF2EC"/>
+  </svg>
+  <div class="wrap">
+    <div class="topbar">
+      <p class="brand">
+        <svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+          <circle cx="15" cy="15" r="13" fill="none" stroke="#9FD2B8" stroke-width="2"/>
+          <circle cx="15" cy="15" r="7" fill="none" stroke="#9FD2B8" stroke-width="1.5" opacity=".6"/>
+          <path d="M15 15 L15 2 A13 13 0 0 1 26.3 8.5 Z" fill="#9FD2B8" opacity=".45"/>
+          <circle cx="21" cy="9" r="2.6" fill="#FF8070"/></svg>
+        tenderradar
+      </p>
+      <div class="top-actions">
+        <button type="button" class="keychip" id="key-open" aria-haspopup="dialog">
+          <span class="dot" aria-hidden="true"></span><span id="key-chip-text">Template mode</span><span class="vh">. Open Claude key settings</span>
+        </button>
+        <a class="btn ghost" data-repo href="https://github.com/SurathDurgaprasad/tenderradar">Star on GitHub</a>
+      </div>
+    </div>
+    <h1>Which tenders are worth bidding on today?</h1>
+    <p class="lead">tenderradar scores each public tender from 0 to 100 against your company profile. Every point comes with a reason you can read, so you can bid on the right ones and skip the rest.</p>
+    <p class="today" id="today-summary" aria-live="polite">Loading the sample digest</p>
+    <div class="cta">
+      <a class="btn primary" href="#run">Run it yourself</a>
+      <a class="btn light" id="digest-link" href="digest/digest-2026-12-27.html">Open the full sample digest</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap notes">
+  <p class="note sample"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 4.5v5.5M9 12.5v1" stroke="currentColor" stroke-width="2"/></svg><span>Built from the invented sample tender file. None of these tenders, issuers or contacts are real.</span></p>
+  <div class="note mode" id="mode-banner">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M3 15l2.2-.6L14.5 5a1.6 1.6 0 0 0-2.3-2.3L3 12z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+    <span id="mode-text">Template mode: add your Claude key for AI-written results.</span>
+    <button type="button" class="linkbtn" id="mode-key">Add your Claude key</button>
+  </div>
+</div>
+
+<main id="main" class="wrap layout" tabindex="-1">
+  <div class="col">
+    <section aria-labelledby="m-h">
+      <h2 class="sec" id="m-h">Matches</h2>
+      <p class="hint" id="m-hint">Scored 70 or more. A red edge means it closes within 7 days of the digest date.</p>
+      <div id="matches" aria-busy="true"><p class="loading">Loading tenders</p></div>
+    </section>
+    <section aria-labelledby="n-h">
+      <h2 class="sec" id="n-h">Near misses</h2>
+      <p class="hint" id="n-hint">Relevant tenders that failed a rule or scored just below the threshold.</p>
+      <div id="misses"></div>
+    </section>
+  </div>
+  <aside class="profile" aria-labelledby="p-h">
+    <h2 id="p-h">Scored for</h2>
+    <p class="pname" id="p-name"></p>
+    <dl id="profile"></dl>
+    <p class="phint">To score tenders for your own company, edit <code>config/profile.yaml</code> and run the CLI.</p>
+  </aside>
+</main>
+
+<section class="free" aria-labelledby="free-h">
+  <div class="wrap free-grid">
+    <div>
+      <h2 id="free-h">Free and open source</h2>
+      <p class="free-lead">MIT licensed. No account, no sign-up and nothing to pay. Run it on your laptop or on free GitHub Actions minutes.</p>
+      <ul class="gets">
+        <li><b>Scores you can check.</b> Relevance, location, value, eligibility, deadline and EMD, each with its own reason.</li>
+        <li><b>A daily digest.</b> HTML, Markdown, plain text and an email file that is written, never sent.</li>
+        <li><b>No repeats.</b> A local SQLite file remembers what was already reported.</li>
+        <li><b>Bid notes from Claude, optional.</b> Bring your own Claude API key. Usage is billed to your own Anthropic account.</li>
+      </ul>
+      <a class="btn primary" data-repo href="https://github.com/SurathDurgaprasad/tenderradar">Star on GitHub</a>
+    </div>
+    <div id="run" tabindex="-1">
+      <h2>Run it yourself in 2 minutes</h2>
+      <ol class="steps">
+        <li><span>Get the code</span><pre><code>git clone https://github.com/SurathDurgaprasad/tenderradar
+cd tenderradar</code></pre></li>
+        <li><span>Install it (Python 3.11 or newer)</span><pre><code>python3 -m venv .venv
+.venv/bin/python -m pip install -e .</code></pre></li>
+        <li><span>Write the digest for a day</span><pre><code>.venv/bin/tenderradar digest --date 2026-12-27</code></pre><p>The files land in <code>out/</code>. On Windows use <code>.venv\Scripts\tenderradar</code>.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p class="auth" id="auth">The official tender document on the issuing portal is always authoritative. Check eligibility, dates, values and required documents there before you bid.</p>
+  <p>Sample data only. tenderradar does not scrape portals and does not send email.</p>
+  <p><a data-repo href="https://github.com/SurathDurgaprasad/tenderradar">Source on GitHub</a>, MIT licence.</p>
+</footer>
+
+<dialog id="key-dialog" aria-labelledby="kd-h">
+  <form id="key-form" novalidate>
+    <h2 id="kd-h">Your Claude API key</h2>
+    <p class="status" id="kd-status" role="status"></p>
+    <p class="err-summary" id="key-summary" tabindex="-1" hidden></p>
+    <div class="field">
+      <label for="key-input">API key</label>
+      <input id="key-input" name="key" type="password" autocomplete="off" spellcheck="false" autocapitalize="off" inputmode="text" aria-describedby="key-error key-help">
+      <p class="err" id="key-error" hidden></p>
+      <p class="help" id="key-help">Get a key at <a href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener noreferrer">platform.claude.com/settings/keys</a>. It starts with sk-ant-.</p>
+    </div>
+    <div class="field">
+      <label class="check"><input type="checkbox" id="key-remember"> Remember on this device</label>
+      <p class="help" id="remember-help">When this is off, the key is forgotten when you close this tab.</p>
+    </div>
+    <div class="field">
+      <label for="model">Model</label>
+      <select id="model" name="model"></select>
+    </div>
+    <p class="privacy">Your key stays in this browser. It is sent only with your own AI requests and is never stored on our server. Claude usage is billed to your own Anthropic account.</p>
+    <div class="actions">
+      <button type="submit" class="btn primary" id="key-save">Save key</button>
+      <button type="button" class="btn" id="key-remove">Remove key</button>
+      <button type="button" class="btn quiet" id="key-close">Close</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>
