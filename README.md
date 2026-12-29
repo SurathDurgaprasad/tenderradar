@@ -159,11 +159,16 @@ Statuses: `match` (score at or above the threshold), `near_miss` (score between 
 the threshold, or a hard fail whose potential score is at or above the floor), `low`,
 `ineligible`, `expired`, `excluded`.
 
-The HTML digest is one column with no external assets. It uses Bahnschrift for numbers and
-headings and the system UI font for body text. Each match shows a large days-left number, the
-score, and a segmented bar coloured by component. "Why this score" expands to show each
-component's reason. Tenders closing within 7 days get an amber edge. The layout is responsive
-and works without JavaScript.
+The HTML digest is one column with no external assets and no JavaScript, so it also works as
+the HTML part of the email. It follows the TenderRadar product look: a ledger-green masthead
+with the date, the summary and a strip of deadlines for the next 30 days (each tag links to its
+match, red tags close within a week), then bid slips on pale sage paper. Each match shows its
+score in a seal, the days left and closing date, value, EMD, location and reference, and a
+segmented bar coloured by component. "Why this score" expands to show each component's reason.
+Tenders closing within 7 days get a red edge and a "Closes soon" stamp. Headings and numbers use
+Zilla Slab when it is installed (falling back to Rockwell, Roboto Slab or Georgia) and the body
+uses Public Sans or the system UI font. It follows the reader's light or dark setting, is
+responsive, and every format repeats that the official tender document is authoritative.
 
 See [TESTING.md](TESTING.md) for tests and [NATIVE_REVIEW.md](NATIVE_REVIEW.md) for regional
 language strings (there are none).

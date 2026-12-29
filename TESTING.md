@@ -23,23 +23,32 @@ The tests are deterministic. Every scoring test pins "today" to 2026-12-27, and 
 `socket.create_connection` with a function that fails the test, so **no test can make a
 network call**. Nothing sends email: the SMTP stub always raises.
 
-## Latest run (2026-12-29)
+## Latest run (2026-12-29, after the digest redesign)
 
-Platform: Linux, Python 3.13, pytest (preinstalled). Command:
+Platform: Linux, Python 3.13, pytest 9.1.1 (preinstalled). Command:
 `PYTHONPATH=src python3 -m pytest -q -p no:cacheprovider`
 
 ```
-85 passed
+87 passed
 ```
 
-**85 passed, 0 failed, 0 skipped.** The 82 tests below plus `test_hosting.py` (3): the
+**87 passed, 0 failed, 0 skipped.** Before the redesign the same command gave 85 passed. The
+two new tests in `test_digest.py` check that the HTML, Markdown and text digests all say the
+official tender document is authoritative, and that the HTML deadline strip links every match
+closing within 30 days (urgent ones in red). `test_hosting.py` (3) still checks the
 Dockerfile's default command, the daily workflow's digest command and its state cache paths,
-and the CI workflow's commands all parse with / match the CLI. The daily workflow is checked
-to be off unless `TENDERRADAR_SCHEDULE_ENABLED` is `1`.
+and the CI workflow's commands, and that the daily workflow is off unless
+`TENDERRADAR_SCHEDULE_ENABLED` is `1`. `digest.py` also compiles under Python 3.11.
 
 The sample digests were regenerated on Linux (`digest --date 2026-12-27`, then `--date
-2026-12-28` on the same state): the HTML, Markdown and text files are byte-identical to
-`examples/`. Not run here: `docker build` and the workflows (no Docker, workflows run on GitHub).
+2026-12-28` on the same state), and a second regeneration is byte-identical for the HTML,
+Markdown and text files. The redesigned HTML has not been viewed in a browser or an email
+client yet. Not run here: `docker build` and the workflows (no Docker, workflows run on GitHub).
+
+## Run before the redesign (2026-12-29)
+
+`PYTHONPATH=src python3 -m pytest -q -p no:cacheprovider` gave **85 passed**, and the
+regenerated sample digests were byte-identical to `examples/`.
 
 ## Earlier run (2026-12-27)
 
