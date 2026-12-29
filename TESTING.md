@@ -151,3 +151,9 @@ test, not a change to make code pass:
   dependencies minimal).
 - Only a local-file source exists. Any real feed would need its own adapter and terms-of-use
   review.
+
+## Run on Linux with packages installed (2026-12-29)
+
+Node 24.24, Python 3.13, on a cloud machine with each project's listed packages installed.
+
+`PYTHONPATH=src python3 -m pytest -q`: 85 passed.
