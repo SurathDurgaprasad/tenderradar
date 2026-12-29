@@ -524,6 +524,87 @@ def render_html(d: Digest) -> str:
 """
 
 
+# --- json (for the static web demo) -----------------------------------------------
+
+def _result_dict(r: ScoreResult) -> dict:
+    t = r.tender
+    e = t.eligibility
+    return {
+        "id": t.id,
+        "title": t.title,
+        "issuing_body": t.issuing_body,
+        "category": t.category,
+        "location": t.location,
+        "city": t.city,
+        "description": t.description,
+        "estimated_value": t.estimated_value,
+        "estimated_value_text": format_inr(t.estimated_value),
+        "emd": t.emd,
+        "emd_text": format_inr(t.emd),
+        "published": t.published.isoformat(),
+        "deadline": t.deadline.isoformat(),
+        "days_left": r.days_left,
+        "urgent": r.urgent,
+        "eligibility": {
+            "min_turnover_text": format_inr(e.min_turnover) if e.min_turnover else "none",
+            "min_years": e.min_years,
+            "certifications": list(e.certifications),
+        },
+        "score": r.score,
+        "potential_score": r.potential_score,
+        "status": r.status.value,
+        "hard_fails": list(r.hard_fails),
+        "near_miss_reason": _near_miss_reason(r) if r.status is Status.NEAR_MISS else "",
+        "matched_keywords": list(r.matched_keywords),
+        "components": [
+            {
+                "name": n,
+                "label": LABELS[n],
+                "points": round(r.components[n].points, 1),
+                "max": round(100 * r.components[n].weight / sum(c.weight for c in r.components.values()), 1),
+                "fraction": round(r.components[n].fraction, 3),
+                "reason": r.components[n].reason,
+            }
+            for n in COMPONENTS
+        ],
+    }
+
+
+def digest_to_dict(d: Digest, profile: CompanyProfile) -> dict:
+    """The digest as plain data for the static web demo (no contact details, no state)."""
+    return {
+        "date": d.date.isoformat(),
+        "summary": _summary(d),
+        "authoritative": AUTHORITATIVE,
+        "sample_data": True,
+        "match_threshold": d.match_threshold,
+        "near_miss_floor": d.near_miss_floor,
+        "urgent_days": d.urgent_days,
+        "counts": {
+            "considered": d.considered,
+            "matches": len(d.matches),
+            "near_misses": len(d.near_misses),
+            "already_seen": d.already_seen_count,
+            "expired": d.expired_count,
+            "excluded": d.excluded_count,
+            "low": d.low_count,
+        },
+        "profile": {
+            "name": profile.name,
+            "capabilities": list(profile.capabilities),
+            "states_served": list(profile.states_served),
+            "nearby_states": list(profile.nearby_states),
+            "value_band_text": f"{format_inr(profile.min_contract_value)} to {format_inr(profile.max_contract_value)}",
+            "turnover_text": format_inr(profile.turnover),
+            "years_in_business": profile.years_in_business,
+            "certifications": list(profile.certifications),
+            "emd_budget_text": format_inr(profile.emd_budget),
+        },
+        "matches": [_result_dict(r) for r in d.matches],
+        "near_misses": [_result_dict(r) for r in d.near_misses],
+    }
+
+
 # --- files -----------------------------------------------------------------------
 
 def build_email(d: Digest, email_to: str, email_from: str) -> EmailMessage:
