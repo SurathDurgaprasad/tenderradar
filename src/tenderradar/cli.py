@@ -1,13 +1,15 @@
-"""Command-line interface: `tenderradar digest|score|list`."""
+"""Command-line interface: `tenderradar digest|score|list|export`."""
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import sys
 from datetime import date
+from pathlib import Path
 
 from .config import COMPONENTS, load_scoring_config
-from .digest import build_digest, write_digest
+from .digest import build_digest, digest_to_dict, write_digest
 from .models import format_inr
 from .profile import ProfileError, load_profile
 from .scoring import score_all
@@ -49,6 +51,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     l = sub.add_parser("list", help="score every tender published by --date")
     _common(l)
+
+    e = sub.add_parser("export", help="write the digest as JSON for the web demo (never records state)")
+    _common(e)
+    e.add_argument("--out", default="site/data/sample-digest.json", help="JSON file to write")
     return ap
 
 
@@ -91,6 +97,16 @@ def main(argv: list[str] | None = None) -> int:
         for kind, path in paths.items():
             print(f"  {kind:<8} {path}")
         print("Email body written to file only; nothing was sent.")
+        return 0
+
+    if args.cmd == "export":
+        # A fresh in-memory store: the export shows the full day and never touches saved state.
+        with SeenStore(":memory:") as store:
+            d = build_digest(tenders, profile, cfg, args.date, store, record=False)
+        out = Path(args.out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(digest_to_dict(d, profile), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"{len(d.matches)} matches and {len(d.near_misses)} near misses written to {out}")
         return 0
 
     visible = [t for t in tenders if t.published <= args.date]

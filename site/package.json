@@ -1,0 +1,9 @@
+{
+  "name": "tenderradar-web-demo",
+  "private": true,
+  "description": "Static web demo for tenderradar. No dependencies; this file only marks js/ as ES modules for node --test.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test ../tests/web/*.test.mjs"
+  }
+}

@@ -1,0 +1,52 @@
+name: Web demo (GitHub Pages)
+
+# Builds the static web demo in site/ and publishes it to GitHub Pages.
+# The deploy job is skipped while the repository is private. After making it public,
+# turn Pages on once: Settings > Pages > Build and deployment > Source: GitHub Actions.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      # The only runtime dependency is PyYAML (pyproject.toml); pytest for the checks.
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest -q
+      - run: node --test tests/web/*.test.mjs
+      # Regenerate the page's data and the full HTML digest from the CLI, so they never drift.
+      - run: tenderradar export --date 2026-12-27 --out site/data/sample-digest.json
+      - run: tenderradar digest --date 2026-12-27 --no-record --state "$RUNNER_TEMP/seen.sqlite3" --out "$RUNNER_TEMP/digest"
+      - run: cp "$RUNNER_TEMP/digest/digest-2026-12-27.html" site/digest/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -2,7 +2,7 @@ name: Tests
 
 on:
   push:
-    branches: [main, unify/main, laptop-build]
+    branches: [main, unify/main, laptop-build, open-source]
   pull_request:
   workflow_dispatch:
 
@@ -23,3 +23,13 @@ jobs:
         with: { python-version: "${{ matrix.python-version }}" }
       - run: python -m pip install -e ".[dev]"
       - run: python -m pytest -q
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      # No packages: the web demo tests use only node:test.
+      - run: node --test tests/web/*.test.mjs
+      - run: for f in site/config.js site/js/*.js; do node --check "$f"; done

@@ -18,12 +18,41 @@ cd tenderradar
 PYTHONPATH=src python3 -m pytest -q -p no:cacheprovider
 ```
 
+Web demo (Node 22 or newer, no packages):
+
+```bash
+node --test tests/web/*.test.mjs
+```
+
 The tests are deterministic. Every scoring test pins "today" to 2026-12-27, and state uses
 `tmp_path`. An autouse fixture in `tests/conftest.py` replaces `socket.socket` and
 `socket.create_connection` with a function that fails the test, so **no test can make a
 network call**. Nothing sends email: the SMTP stub always raises.
 
-## Latest run (2026-12-29, after the digest redesign)
+## Latest run (2026-12-29, open-source branch)
+
+Platform: Linux, Python 3.13, pytest 9.1.1, Node 22.24 (all preinstalled, nothing installed).
+
+- `PYTHONPATH=src python3 -m pytest -q -p no:cacheprovider`: **94 passed**. New since the run
+  below: `test_export.py` (4: the JSON export never records state, leaves out contact details,
+  is the same after a recorded digest, and the committed `site/data/sample-digest.json` matches
+  the CLI) and 3 in `test_hosting.py` (the Pages workflow, the CI web job, and that
+  `site/digest/` matches `examples/`).
+- `node --test tests/web/*.test.mjs`: **16 passed**. `keystore.test.mjs` (6: session storage by
+  default, local storage only with Remember, Remove clears both, blocked storage, key checks,
+  model list), `explain.test.mjs` (5: the key goes only into the SDK client and never into the
+  request body, the request carries the score reasons, template notes, error messages never
+  echo the key, empty answers), `site.test.mjs` (4: every local file the page references
+  exists and is relative, the key field is a never-prefilled password input with the privacy
+  note, no logging or key in URLs, no payment UI), and `app.test.mjs` (1: the page script with
+  a small fake DOM and a fake SDK renders the digest, shows a template note, rejects a bad key,
+  stores a good one in session storage, sends a Claude request with it and removes it).
+- `node --check` on `site/config.js` and `site/js/*.js`: no errors.
+
+Not run here: the page in a real browser (no browser on this machine; the layout has not been
+looked at yet), a real Claude API call, `docker build`, and the GitHub workflows.
+
+## Run after the digest redesign (2026-12-29)
 
 Platform: Linux, Python 3.13, pytest 9.1.1 (preinstalled). Command:
 `PYTHONPATH=src python3 -m pytest -q -p no:cacheprovider`

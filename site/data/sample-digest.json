@@ -1,0 +1,1494 @@
+{
+ "date": "2026-12-27",
+ "summary": "8 new matches, 2 closing within a week.",
+ "authoritative": "The official tender document on the issuing portal is always authoritative. Check eligibility, dates, values and required documents there before you bid.",
+ "sample_data": true,
+ "match_threshold": 70,
+ "near_miss_floor": 40,
+ "urgent_days": 7,
+ "counts": {
+  "considered": 27,
+  "matches": 8,
+  "near_misses": 9,
+  "already_seen": 0,
+  "expired": 3,
+  "excluded": 2,
+  "low": 5
+ },
+ "profile": {
+  "name": "Brightline Systems & Electricals Pvt Ltd (fictional)",
+  "capabilities": [
+   "cctv",
+   "surveillance",
+   "structured cabling",
+   "networking",
+   "lan",
+   "wifi",
+   "fibre optic",
+   "electrical wiring",
+   "electrical installation",
+   "ups",
+   "solar",
+   "street lighting",
+   "led lighting",
+   "access control",
+   "fire alarm",
+   "data centre",
+   "server",
+   "earthing"
+  ],
+  "states_served": [
+   "Telangana",
+   "Andhra Pradesh"
+  ],
+  "nearby_states": [
+   "Karnataka",
+   "Maharashtra",
+   "Tamil Nadu"
+  ],
+  "value_band_text": "₹5.00 L to ₹2.00 Cr",
+  "turnover_text": "₹3.50 Cr",
+  "years_in_business": 6,
+  "certifications": [
+   "ISO 9001",
+   "Electrical Contractor Licence Class A",
+   "MSME Udyam"
+  ],
+  "emd_budget_text": "₹3.00 L"
+ },
+ "matches": [
+  {
+   "id": "TR-2026-002",
+   "title": "Structured cabling and LAN upgrade for district hospital",
+   "issuing_body": "Kondapalli District Hospital Society (fictional)",
+   "category": "IT Networking",
+   "location": "Andhra Pradesh",
+   "city": "Kondapalli",
+   "description": "Cat6A structured cabling, 600 nodes, networking racks, wifi access points and UPS for server room.",
+   "estimated_value": 3200000.0,
+   "estimated_value_text": "₹32.00 L",
+   "emd": 64000.0,
+   "emd_text": "₹64,000",
+   "published": "2026-12-22",
+   "deadline": "2027-01-15",
+   "days_left": 19,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹1.00 Cr",
+    "min_years": 3,
+    "certifications": [
+     "ISO 9001"
+    ]
+   },
+   "score": 100,
+   "potential_score": 100,
+   "status": "match",
+   "hard_fails": [],
+   "near_miss_reason": "",
+   "matched_keywords": [
+    "structured cabling",
+    "networking",
+    "lan",
+    "wifi",
+    "ups",
+    "server"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 35.0,
+     "max": 35.0,
+     "fraction": 1.0,
+     "reason": "Matches 6 capability keyword(s): structured cabling, networking, lan, wifi, ups, server (TF-IDF similarity 0.36)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Andhra Pradesh is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹32.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹1.00 Cr, 6 >= 3 years, certifications: ISO 9001"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "19 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹64,000 within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-005",
+   "title": "Data centre power and UPS refresh",
+   "issuing_body": "Nallamala Institute of Technology (fictional)",
+   "category": "Electrical & IT",
+   "location": "Telangana",
+   "city": "Nallamala",
+   "description": "Modular UPS 2x120 kVA, server rack power distribution, earthing pits and data centre electrical installation.",
+   "estimated_value": 6500000.0,
+   "estimated_value_text": "₹65.00 L",
+   "emd": 130000.0,
+   "emd_text": "₹1.30 L",
+   "published": "2026-12-23",
+   "deadline": "2027-01-10",
+   "days_left": 14,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹2.00 Cr",
+    "min_years": 4,
+    "certifications": [
+     "ISO 9001"
+    ]
+   },
+   "score": 100,
+   "potential_score": 100,
+   "status": "match",
+   "hard_fails": [],
+   "near_miss_reason": "",
+   "matched_keywords": [
+    "electrical installation",
+    "ups",
+    "data centre",
+    "server",
+    "earthing"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 35.0,
+     "max": 35.0,
+     "fraction": 1.0,
+     "reason": "Matches 5 capability keyword(s): electrical installation, ups, data centre, server, earthing (TF-IDF similarity 0.36)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Telangana is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹65.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹2.00 Cr, 6 >= 4 years, certifications: ISO 9001"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "14 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹1.30 L within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-001",
+   "title": "Supply, installation and commissioning of CCTV surveillance for 40 junctions",
+   "issuing_body": "Sundarnagar Smart City Corporation (fictional)",
+   "category": "IT & Security",
+   "location": "Telangana",
+   "city": "Sundarnagar",
+   "description": "IP CCTV cameras, PoE switches, fibre optic backbone and a control-room video wall. Five-year AMC.",
+   "estimated_value": 8500000.0,
+   "estimated_value_text": "₹85.00 L",
+   "emd": 170000.0,
+   "emd_text": "₹1.70 L",
+   "published": "2026-12-20",
+   "deadline": "2027-01-22",
+   "days_left": 26,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹2.00 Cr",
+    "min_years": 3,
+    "certifications": [
+     "ISO 9001"
+    ]
+   },
+   "score": 96,
+   "potential_score": 96,
+   "status": "match",
+   "hard_fails": [],
+   "near_miss_reason": "",
+   "matched_keywords": [
+    "cctv",
+    "surveillance",
+    "fibre optic"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 30.8,
+     "max": 35.0,
+     "fraction": 0.881,
+     "reason": "Matches 3 capability keyword(s): cctv, surveillance, fibre optic (TF-IDF similarity 0.21)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Telangana is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹85.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹2.00 Cr, 6 >= 3 years, certifications: ISO 9001"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "26 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹1.70 L within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-003",
+   "title": "Electrical wiring and LED lighting retrofit, 12 school buildings",
+   "issuing_body": "Krishnapuram Municipal Council (fictional)",
+   "category": "Electrical",
+   "location": "Telangana",
+   "city": "Krishnapuram",
+   "description": "Rewiring, distribution boards, earthing and LED lighting with occupancy sensors.",
+   "estimated_value": 4800000.0,
+   "estimated_value_text": "₹48.00 L",
+   "emd": 96000.0,
+   "emd_text": "₹96,000",
+   "published": "2026-12-24",
+   "deadline": "2026-12-31",
+   "days_left": 4,
+   "urgent": true,
+   "eligibility": {
+    "min_turnover_text": "₹1.50 Cr",
+    "min_years": 5,
+    "certifications": [
+     "Electrical Contractor Licence Class A"
+    ]
+   },
+   "score": 95,
+   "potential_score": 95,
+   "status": "match",
+   "hard_fails": [],
+   "near_miss_reason": "",
+   "matched_keywords": [
+    "electrical wiring",
+    "led lighting",
+    "earthing"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 34.5,
+     "max": 35.0,
+     "fraction": 0.985,
+     "reason": "Matches 3 capability keyword(s): electrical wiring, led lighting, earthing (TF-IDF similarity 0.33)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Telangana is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹48.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹1.50 Cr, 6 >= 5 years, certifications: Electrical Contractor Licence Class A"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 5.7,
+     "max": 10.0,
+     "fraction": 0.571,
+     "reason": "Only 4 day(s) left - penalised (needs 7 days to prepare)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹96,000 within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-006",
+   "title": "Access control and fire alarm system for administrative block",
+   "issuing_body": "Seshadri Public Library Board (fictional)",
+   "category": "Security Systems",
+   "location": "Telangana",
+   "city": "Seshadripet",
+   "description": "Biometric access control, addressable fire alarm panel and CCTV for the reading halls.",
+   "estimated_value": 1900000.0,
+   "estimated_value_text": "₹19.00 L",
+   "emd": 38000.0,
+   "emd_text": "₹38,000",
+   "published": "2026-12-26",
+   "deadline": "2026-12-30",
+   "days_left": 3,
+   "urgent": true,
+   "eligibility": {
+    "min_turnover_text": "₹50.00 L",
+    "min_years": 2,
+    "certifications": []
+   },
+   "score": 93,
+   "potential_score": 93,
+   "status": "match",
+   "hard_fails": [],
+   "near_miss_reason": "",
+   "matched_keywords": [
+    "cctv",
+    "access control",
+    "fire alarm"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 33.8,
+     "max": 35.0,
+     "fraction": 0.967,
+     "reason": "Matches 3 capability keyword(s): cctv, access control, fire alarm (TF-IDF similarity 0.31)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Telangana is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹19.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹50.00 L, 6 >= 2 years, certifications: none required"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 4.3,
+     "max": 10.0,
+     "fraction": 0.429,
+     "reason": "Only 3 day(s) left - penalised (needs 7 days to prepare)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹38,000 within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-004",
+   "title": "Solar street lighting along municipal ring corridor",
+   "issuing_body": "Godavari Valley Water Board (fictional)",
+   "category": "Electrical",
+   "location": "Andhra Pradesh",
+   "city": "Rajavaram",
+   "description": "Supply and erection of 450 solar street lighting poles with LED luminaires and remote monitoring.",
+   "estimated_value": 12000000.0,
+   "estimated_value_text": "₹1.20 Cr",
+   "emd": 240000.0,
+   "emd_text": "₹2.40 L",
+   "published": "2026-12-21",
+   "deadline": "2027-01-30",
+   "days_left": 34,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹3.00 Cr",
+    "min_years": 5,
+    "certifications": [
+     "Electrical Contractor Licence Class A"
+    ]
+   },
+   "score": 92,
+   "potential_score": 92,
+   "status": "match",
+   "hard_fails": [],
+   "near_miss_reason": "",
+   "matched_keywords": [
+    "solar",
+    "street lighting"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 26.8,
+     "max": 35.0,
+     "fraction": 0.767,
+     "reason": "Matches 2 capability keyword(s): solar, street lighting (TF-IDF similarity 0.36)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Andhra Pradesh is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹1.20 Cr is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹3.00 Cr, 6 >= 5 years, certifications: Electrical Contractor Licence Class A"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "34 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹2.40 L within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-008",
+   "title": "Pan-India rollout of branch CCTV and networking kits",
+   "issuing_body": "Vindhya Cooperative Bank Federation (fictional)",
+   "category": "IT & Security",
+   "location": "Pan-India",
+   "city": "",
+   "description": "Standard CCTV kit, small-office networking and UPS for 220 branches; regional installation teams.",
+   "estimated_value": 15000000.0,
+   "estimated_value_text": "₹1.50 Cr",
+   "emd": 250000.0,
+   "emd_text": "₹2.50 L",
+   "published": "2026-12-25",
+   "deadline": "2027-02-05",
+   "days_left": 40,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹3.00 Cr",
+    "min_years": 5,
+    "certifications": [
+     "ISO 9001"
+    ]
+   },
+   "score": 90,
+   "potential_score": 90,
+   "status": "match",
+   "hard_fails": [],
+   "near_miss_reason": "",
+   "matched_keywords": [
+    "cctv",
+    "networking",
+    "ups"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 28.4,
+     "max": 35.0,
+     "fraction": 0.81,
+     "reason": "Matches 3 capability keyword(s): cctv, networking, ups (TF-IDF similarity 0.13)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 11.2,
+     "max": 15.0,
+     "fraction": 0.75,
+     "reason": "Pan-India tender: executable from served states"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹1.50 Cr is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹3.00 Cr, 6 >= 5 years, certifications: ISO 9001"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "40 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹2.50 L within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-007",
+   "title": "Campus wifi and fibre optic ring",
+   "issuing_body": "Palmyra Agricultural University (fictional)",
+   "category": "IT Networking",
+   "location": "Karnataka",
+   "city": "Palmyra Nagar",
+   "description": "Outdoor wifi, fibre optic ring across 14 buildings, core networking switches and LAN integration.",
+   "estimated_value": 9000000.0,
+   "estimated_value_text": "₹90.00 L",
+   "emd": 180000.0,
+   "emd_text": "₹1.80 L",
+   "published": "2026-12-19",
+   "deadline": "2027-01-25",
+   "days_left": 29,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹2.50 Cr",
+    "min_years": 5,
+    "certifications": [
+     "ISO 9001"
+    ]
+   },
+   "score": 89,
+   "potential_score": 89,
+   "status": "match",
+   "hard_fails": [],
+   "near_miss_reason": "",
+   "matched_keywords": [
+    "networking",
+    "lan",
+    "wifi",
+    "fibre optic"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 32.0,
+     "max": 35.0,
+     "fraction": 0.914,
+     "reason": "Matches 4 capability keyword(s): networking, lan, wifi, fibre optic (TF-IDF similarity 0.25)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 7.5,
+     "max": 15.0,
+     "fraction": 0.5,
+     "reason": "Karnataka is a nearby (not primary) state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹90.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹2.50 Cr, 6 >= 5 years, certifications: ISO 9001"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "29 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹1.80 L within budget ₹3.00 L"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "id": "TR-2026-012",
+   "title": "Port-wide CCTV surveillance upgrade",
+   "issuing_body": "Coastal Ports Trust of Ravipatnam (fictional)",
+   "category": "IT & Security",
+   "location": "Andhra Pradesh",
+   "city": "Ravipatnam",
+   "description": "Thermal and PTZ CCTV, fibre optic backhaul and surveillance control room. EMD 4.5 lakh.",
+   "estimated_value": 19500000.0,
+   "estimated_value_text": "₹1.95 Cr",
+   "emd": 450000.0,
+   "emd_text": "₹4.50 L",
+   "published": "2026-12-21",
+   "deadline": "2027-01-29",
+   "days_left": 33,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹2.50 Cr",
+    "min_years": 5,
+    "certifications": [
+     "ISO 9001"
+    ]
+   },
+   "score": 0,
+   "potential_score": 87,
+   "status": "near_miss",
+   "hard_fails": [
+    "EMD ₹4.50 L exceeds budget ₹3.00 L"
+   ],
+   "near_miss_reason": "EMD ₹4.50 L exceeds budget ₹3.00 L",
+   "matched_keywords": [
+    "cctv",
+    "surveillance",
+    "fibre optic"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 31.6,
+     "max": 35.0,
+     "fraction": 0.903,
+     "reason": "Matches 3 capability keyword(s): cctv, surveillance, fibre optic (TF-IDF similarity 0.24)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Andhra Pradesh is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹1.95 Cr is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹2.50 Cr, 6 >= 5 years, certifications: ISO 9001"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "33 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 0.0,
+     "max": 10.0,
+     "fraction": 0.0,
+     "reason": "EMD ₹4.50 L exceeds budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-009",
+   "title": "Smart city command centre: CCTV, networking and data centre",
+   "issuing_body": "Sundarnagar Smart City Corporation (fictional)",
+   "category": "IT & Security",
+   "location": "Telangana",
+   "city": "Sundarnagar",
+   "description": "Integrated command centre with CCTV analytics, data centre, server farm and fibre optic network.",
+   "estimated_value": 18000000.0,
+   "estimated_value_text": "₹1.80 Cr",
+   "emd": 280000.0,
+   "emd_text": "₹2.80 L",
+   "published": "2026-12-22",
+   "deadline": "2027-01-28",
+   "days_left": 32,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹10.00 Cr",
+    "min_years": 5,
+    "certifications": [
+     "ISO 9001"
+    ]
+   },
+   "score": 0,
+   "potential_score": 84,
+   "status": "near_miss",
+   "hard_fails": [
+    "Turnover ₹3.50 Cr is below required ₹10.00 Cr"
+   ],
+   "near_miss_reason": "Turnover ₹3.50 Cr is below required ₹10.00 Cr",
+   "matched_keywords": [
+    "cctv",
+    "networking",
+    "fibre optic",
+    "data centre",
+    "server"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 34.2,
+     "max": 35.0,
+     "fraction": 0.978,
+     "reason": "Matches 5 capability keyword(s): cctv, networking, fibre optic, data centre, server (TF-IDF similarity 0.32)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Telangana is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹1.80 Cr is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 0.0,
+     "max": 15.0,
+     "fraction": 0.0,
+     "reason": "Not eligible: Turnover ₹3.50 Cr is below required ₹10.00 Cr"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "32 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹2.80 L within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-011",
+   "title": "Substation-adjacent electrical installation and earthing",
+   "issuing_body": "Tungabhadra Power Distribution Co. (fictional)",
+   "category": "Electrical",
+   "location": "Andhra Pradesh",
+   "city": "Hosapuram",
+   "description": "HT/LT electrical installation, earthing grid and LED lighting for a 33 kV yard. 10 years experience.",
+   "estimated_value": 7500000.0,
+   "estimated_value_text": "₹75.00 L",
+   "emd": 150000.0,
+   "emd_text": "₹1.50 L",
+   "published": "2026-12-23",
+   "deadline": "2027-01-20",
+   "days_left": 24,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹2.00 Cr",
+    "min_years": 10,
+    "certifications": [
+     "Electrical Contractor Licence Class A"
+    ]
+   },
+   "score": 0,
+   "potential_score": 84,
+   "status": "near_miss",
+   "hard_fails": [
+    "6 years in business; 10 years required"
+   ],
+   "near_miss_reason": "6 years in business; 10 years required",
+   "matched_keywords": [
+    "electrical installation",
+    "led lighting",
+    "earthing"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 33.6,
+     "max": 35.0,
+     "fraction": 0.96,
+     "reason": "Matches 3 capability keyword(s): electrical installation, led lighting, earthing (TF-IDF similarity 0.30)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Andhra Pradesh is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹75.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 0.0,
+     "max": 15.0,
+     "fraction": 0.0,
+     "reason": "Not eligible: 6 years in business; 10 years required"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "24 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹1.50 L within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-010",
+   "title": "Secure LAN and server room for revenue records office",
+   "issuing_body": "Krishnapuram Municipal Council (fictional)",
+   "category": "IT Networking",
+   "location": "Telangana",
+   "city": "Krishnapuram",
+   "description": "Structured cabling, networking, server rack and UPS. Bidder must hold ISO 27001.",
+   "estimated_value": 2700000.0,
+   "estimated_value_text": "₹27.00 L",
+   "emd": 54000.0,
+   "emd_text": "₹54,000",
+   "published": "2026-12-24",
+   "deadline": "2027-01-18",
+   "days_left": 22,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹50.00 L",
+    "min_years": 3,
+    "certifications": [
+     "ISO 9001",
+     "ISO 27001"
+    ]
+   },
+   "score": 0,
+   "potential_score": 82,
+   "status": "near_miss",
+   "hard_fails": [
+    "Missing certification(s): ISO 27001"
+   ],
+   "near_miss_reason": "Missing certification(s): ISO 27001",
+   "matched_keywords": [
+    "structured cabling",
+    "networking",
+    "lan",
+    "ups",
+    "server"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 31.9,
+     "max": 35.0,
+     "fraction": 0.912,
+     "reason": "Matches 5 capability keyword(s): structured cabling, networking, lan, ups, server (TF-IDF similarity 0.25)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Telangana is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹27.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 0.0,
+     "max": 15.0,
+     "fraction": 0.0,
+     "reason": "Not eligible: Missing certification(s): ISO 27001"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "22 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹54,000 within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-013",
+   "title": "Hostel electrical wiring and solar water heating",
+   "issuing_body": "Nallamala Institute of Technology (fictional)",
+   "category": "Electrical",
+   "location": "Telangana",
+   "city": "Nallamala",
+   "description": "Electrical wiring, solar water heaters and LED lighting for three hostels. Turnover 4 crore.",
+   "estimated_value": 3900000.0,
+   "estimated_value_text": "₹39.00 L",
+   "emd": 78000.0,
+   "emd_text": "₹78,000",
+   "published": "2026-12-26",
+   "deadline": "2027-01-02",
+   "days_left": 6,
+   "urgent": true,
+   "eligibility": {
+    "min_turnover_text": "₹4.00 Cr",
+    "min_years": 3,
+    "certifications": [
+     "Electrical Contractor Licence Class A"
+    ]
+   },
+   "score": 0,
+   "potential_score": 82,
+   "status": "near_miss",
+   "hard_fails": [
+    "Turnover ₹3.50 Cr is below required ₹4.00 Cr"
+   ],
+   "near_miss_reason": "Turnover ₹3.50 Cr is below required ₹4.00 Cr",
+   "matched_keywords": [
+    "electrical wiring",
+    "solar",
+    "led lighting"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 33.8,
+     "max": 35.0,
+     "fraction": 0.966,
+     "reason": "Matches 3 capability keyword(s): electrical wiring, solar, led lighting (TF-IDF similarity 0.31)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Telangana is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹39.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 0.0,
+     "max": 15.0,
+     "fraction": 0.0,
+     "reason": "Not eligible: Turnover ₹3.50 Cr is below required ₹4.00 Cr"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 8.6,
+     "max": 10.0,
+     "fraction": 0.857,
+     "reason": "Only 6 day(s) left - penalised (needs 7 days to prepare)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹78,000 within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-015",
+   "title": "Minor electrical repairs in staff quarters",
+   "issuing_body": "Seshadri Public Library Board (fictional)",
+   "category": "Electrical",
+   "location": "Telangana",
+   "city": "Seshadripet",
+   "description": "Replacement of switches and electrical wiring in 6 quarters.",
+   "estimated_value": 180000.0,
+   "estimated_value_text": "₹1.80 L",
+   "emd": 0.0,
+   "emd_text": "₹0",
+   "published": "2026-12-26",
+   "deadline": "2027-01-08",
+   "days_left": 12,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "none",
+    "min_years": 0,
+    "certifications": []
+   },
+   "score": 68,
+   "potential_score": 68,
+   "status": "near_miss",
+   "hard_fails": [],
+   "near_miss_reason": "Scored 68, below the match threshold. Weakest area: Value ₹1.80 L is below minimum ₹5.00 L",
+   "matched_keywords": [
+    "electrical wiring"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 13.1,
+     "max": 35.0,
+     "fraction": 0.374,
+     "reason": "Matches 1 capability keyword(s): electrical wiring (TF-IDF similarity 0.16)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Telangana is a served state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 5.4,
+     "max": 15.0,
+     "fraction": 0.36,
+     "reason": "Value ₹1.80 L is below minimum ₹5.00 L"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹0, 6 >= 0 years, certifications: none required"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "12 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "No EMD required (or exempt)"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-016",
+   "title": "Wifi hotspots in bus stations, western region",
+   "issuing_body": "Vindhya State Transport Undertaking (fictional)",
+   "category": "IT Networking",
+   "location": "Gujarat",
+   "city": "Vindhyagarh",
+   "description": "Public wifi hotspots and networking backhaul for 60 bus stations.",
+   "estimated_value": 30000000.0,
+   "estimated_value_text": "₹3.00 Cr",
+   "emd": 290000.0,
+   "emd_text": "₹2.90 L",
+   "published": "2026-12-24",
+   "deadline": "2027-02-01",
+   "days_left": 36,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹2.00 Cr",
+    "min_years": 3,
+    "certifications": []
+   },
+   "score": 64,
+   "potential_score": 64,
+   "status": "near_miss",
+   "hard_fails": [],
+   "near_miss_reason": "Scored 64, below the match threshold. Weakest area: Gujarat is outside the served regions",
+   "matched_keywords": [
+    "networking",
+    "wifi"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 19.2,
+     "max": 35.0,
+     "fraction": 0.55,
+     "reason": "Matches 2 capability keyword(s): networking, wifi (TF-IDF similarity 0.10)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 0.0,
+     "max": 15.0,
+     "fraction": 0.0,
+     "reason": "Gujarat is outside the served regions"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 10.0,
+     "max": 15.0,
+     "fraction": 0.667,
+     "reason": "Value ₹3.00 Cr exceeds maximum ₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹2.00 Cr, 6 >= 3 years, certifications: none required"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "36 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹2.90 L within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-017",
+   "title": "UPS batteries replacement",
+   "issuing_body": "Kondapalli District Hospital Society (fictional)",
+   "category": "Electrical",
+   "location": "Maharashtra",
+   "city": "Kondapalli",
+   "description": "Replacement of UPS batteries for 4 kVA units.",
+   "estimated_value": 650000.0,
+   "estimated_value_text": "₹6.50 L",
+   "emd": 13000.0,
+   "emd_text": "₹13,000",
+   "published": "2026-12-27",
+   "deadline": "2026-12-29",
+   "days_left": 2,
+   "urgent": true,
+   "eligibility": {
+    "min_turnover_text": "₹10.00 L",
+    "min_years": 1,
+    "certifications": []
+   },
+   "score": 62,
+   "potential_score": 62,
+   "status": "near_miss",
+   "hard_fails": [],
+   "near_miss_reason": "Scored 62, below the match threshold. Weakest area: Only 2 day(s) left - penalised (needs 7 days to prepare)",
+   "matched_keywords": [
+    "ups"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 11.5,
+     "max": 35.0,
+     "fraction": 0.327,
+     "reason": "Matches 1 capability keyword(s): ups (TF-IDF similarity 0.11)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 7.5,
+     "max": 15.0,
+     "fraction": 0.5,
+     "reason": "Maharashtra is a nearby (not primary) state"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹6.50 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹10.00 L, 6 >= 1 years, certifications: none required"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 2.9,
+     "max": 10.0,
+     "fraction": 0.286,
+     "reason": "Only 2 day(s) left - penalised (needs 7 days to prepare)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹13,000 within budget ₹3.00 L"
+    }
+   ]
+  },
+  {
+   "id": "TR-2026-014",
+   "title": "CCTV for bus depots",
+   "issuing_body": "Vindhya State Transport Undertaking (fictional)",
+   "category": "IT & Security",
+   "location": "Punjab",
+   "city": "Vindhyagarh",
+   "description": "CCTV cameras and NVRs for 18 bus depots.",
+   "estimated_value": 2000000.0,
+   "estimated_value_text": "₹20.00 L",
+   "emd": 40000.0,
+   "emd_text": "₹40,000",
+   "published": "2026-12-20",
+   "deadline": "2027-01-14",
+   "days_left": 18,
+   "urgent": false,
+   "eligibility": {
+    "min_turnover_text": "₹50.00 L",
+    "min_years": 2,
+    "certifications": []
+   },
+   "score": 60,
+   "potential_score": 60,
+   "status": "near_miss",
+   "hard_fails": [],
+   "near_miss_reason": "Scored 60, below the match threshold. Weakest area: Punjab is outside the served regions",
+   "matched_keywords": [
+    "cctv"
+   ],
+   "components": [
+    {
+     "name": "relevance",
+     "label": "Relevance",
+     "points": 9.6,
+     "max": 35.0,
+     "fraction": 0.274,
+     "reason": "Matches 1 capability keyword(s): cctv (TF-IDF similarity 0.05)"
+    },
+    {
+     "name": "location",
+     "label": "Location",
+     "points": 0.0,
+     "max": 15.0,
+     "fraction": 0.0,
+     "reason": "Punjab is outside the served regions"
+    },
+    {
+     "name": "value",
+     "label": "Value",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Value ₹20.00 L is within target band ₹5.00 L-₹2.00 Cr"
+    },
+    {
+     "name": "eligibility",
+     "label": "Eligibility",
+     "points": 15.0,
+     "max": 15.0,
+     "fraction": 1.0,
+     "reason": "Eligible: turnover ₹3.50 Cr >= ₹50.00 L, 6 >= 2 years, certifications: none required"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "18 days left (>= 7 needed)"
+    },
+    {
+     "name": "emd",
+     "label": "EMD",
+     "points": 10.0,
+     "max": 10.0,
+     "fraction": 1.0,
+     "reason": "EMD ₹40,000 within budget ₹3.00 L"
+    }
+   ]
+  }
+ ]
+}
